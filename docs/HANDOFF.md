@@ -1,8 +1,22 @@
 # Devir Notu
 
-Son güncelleme: 25 Eylül 2026
+Son güncelleme: 28 Eylül 2026
 
 ## Nerede kalındı
+
+**28 Eylül 2026 — yayımlanmamış taslak: `GA-REMOTE`.** Kullanıcının isteğiyle
+`docs/taslaklar/GA-REMOTE_Uzaktan_Istasyon_Gorus_Talebi_v0.1.md` eklendi: amatör istasyonun
+internet üzerinden uzaktan işletilmesi için BTK + KEGM'ye **C (yazılı görüş)** taslağı. Konu
+oylamadaki 22 gri alanda **yoktu**; bu yüzden Tablo B'ye, `maddeler.json`'a ve yayın sayfasına
+**eklenmedi**, sürüm ve CHANGELOG değişmedi. Nasıl taşınacağı (yeni oylama turu mu, "oylamaya
+girmemiş öneri" notuyla Tablo B v1.6 mı) kullanıcının kararı.
+
+Taslakta birincil metinden okunanlar: **FTM 2022 Md.22 (tam metin; §12 "internet-telsiz
+arayüzü kullanan … faaliyetler" serbest, §13 TCP/IP'yi amatör yöntem sayıyor)**, KEGM Yön.
+Md.23 (2010) ve 2011 değişikliği (Md.23'e dokunmuyor), mülga 2004 Yön. Md.24/a. Açık kalan:
+KEGM Yön.'ün 2011 sonrası değişiklikleri arşivde yok — başvurudan önce mevzuat.gov.tr
+konsolide metniyle Md.23 teyit edilmeli. Bağlam: `sdr-server` projesinde IC-705'in uzaktan
+işletilmesi sorusundan çıktı.
 
 **24 Eylül 2026 — Sürüm 1.8.** Issue #2'nin
 **Tablo A'ya düşen kısmı bitti**: Analiz v1.2, Envanter v1.2, `maddeler.json` (GA-3, GA-BAND-3,
