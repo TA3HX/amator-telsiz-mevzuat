@@ -2,11 +2,14 @@
 
 **Görüş talebi taslağı · v0.1 · 28 Eylül 2026**
 
-> **Durum: çalışma taslağı, yayımlanmadı.** Bu konu 9 Ağustos – 8 Eylül 2026 uzlaşı
-> oylamasındaki 22 gri alan arasında **yer almadı**; topluluk tercihi yoktur. Tablo B'ye ve
-> `maddeler.json`'a eklenmedi. Eklenip eklenmeyeceği ve nasıl ekleneceği (yeni oylama turu
-> veya "oylamaya girmemiş öneri" notuyla Tablo B) ayrı bir karardır. Bu metin hiçbir kurumun
-> veya derneğin resmî görüşünü temsil etmez.
+> **Güncelleme 28.09.2026:** Tablo B v1.6'ya "4. Oylamaya Girmemiş Öneriler / Öneri Ö1"
+> olarak eklendi. Bu dosya çalışma notu olarak kalıyor.
+>
+> **Durum: çalışma notu.** Bu konu 9 Ağustos – 8 Eylül 2026 uzlaşı oylamasındaki 22 gri alan
+> arasında **yer almadı**; topluluk tercihi yoktur. Bu yüzden Tablo B'de oylanmış taleplerden ayrı
+> bir bölümde, açık notla duruyor; `maddeler.json`'a eklenmedi (oylama madde listesi). Kuruma
+> iletilmeden önce bir sonraki oylama turunda veya kulüp/dernek düzeyinde değerlendirilmesi
+> önerilir. Bu metin hiçbir kurumun veya derneğin resmî görüşünü temsil etmez.
 
 | | |
 |---|---|

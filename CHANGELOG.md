@@ -1,5 +1,28 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.11 — 28 Eylül 2026
+
+**Tablo B v1.6: oylamaya girmemiş öneriler için 4. bölüm; ilk öneri GA-REMOTE.**
+
+- **GA-REMOTE — amatör istasyonun internet üzerinden uzaktan işletilmesi.** BTK ve KEGM'ye
+  **C (yazılı görüş)** talebi olarak "Öneri Ö1" başlığıyla eklendi; talep matrisine satır olarak
+  girdi. Altı soru: FTM Md.22/12 kapsamı, operatörün istasyon başında bulunması, yurt dışından
+  işletim, çağrı işaretinin bildirilme biçimi, denetim bağlantısının şifrelenmesi (Md.22/13),
+  bağlantı kesilmesine karşı güvenlik önlemleri.
+- **Bu konu uzlaşı oylamasındaki 22 gri alanda yoktu.** Oylanmış 20 talepten ayrı, kendi
+  bölümünde ve açık bir notla duruyor; kuruma iletilmeden önce bir sonraki oylama turunda veya
+  kulüp/dernek düzeyinde değerlendirilmesi öneriliyor. Oylanmış taleplerin hiçbiri değişmedi.
+  `maddeler.json`, Sayım Raporu ve ham veri **bilerek** değiştirilmedi.
+- **Birincil metinden okunan öncüller:** FTM Teknik Ölçütler (2022) Md.22'nin tamamı — §12
+  "internet-telsiz arayüzü kullanan diğer amatör telsizcilik faaliyetleri"ni serbest sayıyor, §13
+  TCP/IP'yi uluslararası amatör yöntemler arasında sayıyor, §10-11 "gözetim" ve "hazır bulunma"
+  şartlarını içeriyor; KEGM Yönetmeliği Md.23/1-c, f, g, ı; 2011 değişiklik yönetmeliği (Md.23'e
+  dokunmuyor); mülga 2004 Yönetmeliği Md.24/a.
+- **Açık:** KEGM Yönetmeliği'nin 2011 sonrası değişiklikleri arşivde yok; başvurudan önce Md.23
+  güncel konsolide metinle teyit edilmeli. Çalışma notu: `docs/taslaklar/GA-REMOTE_…_v0.1.md`.
+
+---
+
 ## Sürüm 1.10 — 25 Eylül 2026
 
 **GA-BAND-3, Milli Frekans Planı'nın ulusal sütununa göre yeniden ifade edildi (Tablo B v1.5,

@@ -4,12 +4,18 @@ Son güncelleme: 28 Eylül 2026
 
 ## Nerede kalındı
 
-**28 Eylül 2026 — yayımlanmamış taslak: `GA-REMOTE`.** Kullanıcının isteğiyle
-`docs/taslaklar/GA-REMOTE_Uzaktan_Istasyon_Gorus_Talebi_v0.1.md` eklendi: amatör istasyonun
-internet üzerinden uzaktan işletilmesi için BTK + KEGM'ye **C (yazılı görüş)** taslağı. Konu
-oylamadaki 22 gri alanda **yoktu**; bu yüzden Tablo B'ye, `maddeler.json`'a ve yayın sayfasına
-**eklenmedi**, sürüm ve CHANGELOG değişmedi. Nasıl taşınacağı (yeni oylama turu mu, "oylamaya
-girmemiş öneri" notuyla Tablo B v1.6 mı) kullanıcının kararı.
+**28 Eylül 2026 — Sürüm 1.11: Tablo B v1.6, GA-REMOTE öneri olarak eklendi.** Kullanıcının
+kararıyla `GA-REMOTE` (amatör istasyonun internet üzerinden uzaktan işletilmesi; BTK + KEGM'ye
+**C, yazılı görüş**) Tablo B'ye **"4. Oylamaya Girmemiş Öneriler"** adlı yeni bölümde "Öneri Ö1"
+olarak ve talep matrisine satır olarak girdi. Konu oylamadaki 22 gri alanda **yoktu**; bölüm başındaki
+not bunu açıkça söylüyor. `maddeler.json`, Sayım Raporu, ham veri **bilerek** değişmedi — GA-REMOTE
+oylama madde listesinde yok. Çalışma notu `docs/taslaklar/GA-REMOTE_Uzaktan_Istasyon_Gorus_Talebi_v0.1.md`.
+
+v1.6, v1.5'ten kopyalanan paragraflarla üretildi (Taslak 11 ve Ek başlığı kalıp); yalnız
+`word/document.xml` değişti, diğer 15 parça bayt bayt aynı. Paragraf farkı: yeni bölüm (21),
+matris satırı (6 hücre), sürüm geçmişi ve kapsam satırı. **Tuzak:** `<w:t[^>]*>` düzenli ifadesi
+`<w:tc>`/`<w:tcPr>`'ı da yakalar — tablo hücresi metni okurken `<w:t(?:\s[^>]*)?>` kullanın.
+Word'de açılıp görsel olarak kontrol edilmedi (makinede Word/LibreOffice yok); XML geçerli.
 
 Taslakta birincil metinden okunanlar: **FTM 2022 Md.22 (tam metin; §12 "internet-telsiz
 arayüzü kullanan … faaliyetler" serbest, §13 TCP/IP'yi amatör yöntem sayıyor)**, KEGM Yön.
