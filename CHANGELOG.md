@@ -1,5 +1,35 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.12 — 11 Ekim 2026
+
+**GA-POTA: belediye parklarındaki izin süreci, mülki idare ve KEGM çağrı işareti (Tablo A v1.5,
+Tablo B v1.7).**
+
+Bir katkıcının paylaştığı İBB kaynakları birincil metinden okundu ve GA-POTA'daki boşluklar
+kapatıldı:
+
+- **Belediye parklarında süreci belgelenmiş bir örnek var.** İBB Kamu Hizmet Envanteri (Park ve
+  Bahçeler Dairesi Başkanlığı, 2026), İBB'ye ait park ve yeşil alanlarda "her türlü aktivite ve
+  etkinlik" için Anadolu/Avrupa Yakası Park ve Bahçeler Şube Müdürlüğüne dilekçeyle başvurulan bir izin
+  süreci tanımlıyor (2 hafta / 30 gün; Zabıta ve Gelirler değerlendirmeye katılıyor, saha takibi
+  yapılıyor). Tarihi koru ve kent ormanları için ayrı bir birim var. Belgelerde muhatabın alanı yöneten
+  belediye (büyükşehir veya ilçe) olduğu yazıldı; örneğin yalnız İBB için geçerli olduğu belirtildi.
+- **Kaynaksız iki ifade kaldırıldı veya işaretlendi.** "Belediye parklarında kısa süreli bireysel kullanım
+  genellikle ek izin gerektirmez" ve "anten 3 m'nin altındaysa çoğu durumda sorun çıkmaz" ifadeleri bir
+  kaynağa dayanmıyordu ve İBB'nin "her türlü aktivite" ifadesiyle çelişiyordu; kaldırıldı. Milli parklardaki
+  benzer ifade "iddia" olarak işaretlendi. "Bireysel kullanım" ile izne tabi "aktivite" arasındaki sınırın
+  tanımsızlığı gri alanın kendisi olarak yazıldı.
+- **Mülki idare.** İBB'nin kıyı hizmetleri birimi, halka açık alanlardaki izne tabi etkinlikler için iznin
+  mülki idareden alınmasını söylüyor ama dayanak göstermiyor. 2911 sayılı Toplantı ve Gösteri Yürüyüşleri
+  Kanunu okundu: izin değil 48 saat önceden bildirim öngörüyor (Md.3, 10), "toplantı"yı kamuoyu oluşturma
+  amacıyla tanımlıyor (Md.2/a), spor ve bilimsel amaçlı toplantıları kapsam dışında bırakıyor (Md.4/c).
+  Bir POTA aktivasyonunun bu kapsama girip girmediği yoruma açık olarak yazıldı.
+- **KEGM'nin özel etkinlik çağrı işareti yer izni değildir.** KEGM Yönetmeliği Md.8 yalnızca çağrı
+  işareti tahsis eder. Tablo B'deki kılavuz talebinin kapsamına bu ve mülki idarenin rolü eklendi;
+  oylanan talep değişmedi.
+
+---
+
 ## Sürüm 1.11 — 28 Eylül 2026
 
 **Tablo B v1.6: oylamaya girmemiş öneriler için 4. bölüm; ilk öneri GA-REMOTE.**

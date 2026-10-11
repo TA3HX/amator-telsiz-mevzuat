@@ -1,8 +1,19 @@
 # Devir Notu
 
-Son güncelleme: 28 Eylül 2026
+Son güncelleme: 11 Ekim 2026
 
 ## Nerede kalındı
+
+**11 Ekim 2026 — Sürüm 1.12: GA-POTA (Tablo A v1.5, Tablo B v1.7).** Kullanıcının paylaştığı İBB
+kaynakları (Park ve Bahçeler Kamu Hizmet Envanteri 2026, Deniz Hizmetleri kıyı etkinlikleri sayfası)
+ve 2911 sayılı Kanun (Md.2-4, 10) birincil metinden okundu. Eklenenler: belediye parklarında muhatap
+alanı yöneten belediye (İBB örneği: dilekçe, 2 hafta / 30 gün, Zabıta takibi); mülki idare (2911 izin
+değil bildirim; POTA'nın kapsama girip girmediği yoruma açık); KEGM Md.8 özel etkinlik çağrı işareti
+yer izni değil. Kaldırılan: "belediye parklarında bireysel kullanım genellikle serbest" ve "anten
+< 3 m sorun çıkmaz" (kaynaksız; İBB'nin "her türlü aktivite" ifadesiyle çelişiyordu). **Dikkat:** İBB
+örneği genellenmedi; diğer belediyeler için birincil kaynak yok. Milli park ve orman bölümündeki
+benzer kaynaksız ifadeler yalnızca "iddia" diye işaretlendi; bu iddiaları doğrulamak için DKMP ve OGM
+kaynakları ayrıca okunmalı.
 
 **28 Eylül 2026 — Sürüm 1.11: Tablo B v1.6, GA-REMOTE öneri olarak eklendi.** Kullanıcının
 kararıyla `GA-REMOTE` (amatör istasyonun internet üzerinden uzaktan işletilmesi; BTK + KEGM'ye
