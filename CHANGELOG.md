@@ -1,5 +1,28 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.13 — 15 Kasım 2026
+
+**Dernek mevzuatı atıfları ve TRAC Tüzüğü satırı (Tablo A Analiz v1.6, Envanter v1.6).**
+
+- **"Dernek" kavramının yasal dayanağı eklendi.** GA-CROSS'ta röle işletimini derneklere bağlayan
+  hükümler (FTM Md.22 §12, Tablo 25, KEGM Yön. Md.6/2-ç) anılıyordu ama "dernek" ve "tüzel kişilik"
+  kavramlarının dayanağı belgelerin hiçbir yerinde gösterilmiyordu. Birincil metinden okunarak
+  eklendi: dernek, en az yedi gerçek veya tüzel kişinin önceden izin almaksızın kurabildiği, tüzel
+  kişiliğe sahip kişi topluluğudur (TMK Md.56-57; 5253 Md.2/a, Md.3) ve kuruluş bildiriminin mülki
+  amire verilmesiyle tüzel kişilik kazanır (TMK Md.59). Dernek şubelerinin ve platformların ayrı
+  tüzel kişiliği yoktur (5253 Md.2/f, h). Bu bir atıf eklemesidir; GA-CROSS'un sorun tanımı ve
+  oylanan talep değişmedi.
+- **Envanter, TRAC Tüzüğü satırı (16. madde).** Tüzük metni (19 sayfa) okundu. Bağlantı ana sayfa
+  yerine doğrudan tüzük PDF'ine çevrildi; 22.04.2018 tarihi doğrulandı. "İlgili maddeler" sütunu
+  madde numaralarıyla dolduruldu. "IARU ile ilişki resmi bir düzenlemeye dayanmıyor" ifadesi
+  düzeltildi: tüzüğün kapağına göre IARU üyeliği 07.12.1995 tarihli ve 95/7671 sayılı Bakanlar Kurulu
+  Kararına dayanıyor (karar Resmî Gazete'den doğrulanmadı); derneklerin uluslararası kuruluşlara
+  katılmasının bugünkü dayanağı 5253 Md.5. Resmi bir dayanağı olmayan kısım, IARU bandplan
+  kararlarının ulusal düzenlemeye aktarılması; bu tespit korundu.
+- **Kaynak listesi:** 4721 TMK ve 5253 Dernekler Kanunu ek birincil kaynaklar tablosuna eklendi.
+
+---
+
 ## Sürüm 1.12 — 11 Ekim 2026
 
 **GA-POTA: belediye parklarındaki izin süreci, mülki idare ve KEGM çağrı işareti (Tablo A v1.5,

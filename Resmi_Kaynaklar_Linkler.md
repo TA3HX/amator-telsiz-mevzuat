@@ -19,7 +19,7 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 | 13 | MFP — ITU-RR Dipnotları | https://www.btk.gov.tr/milli-frekans-plani |
 | 14 | FTM Teknik Ölçütler (Ek-5, Tablo 25) | https://www.btk.gov.tr/uploads/pages/frekans-tahsisinden-muaf-telsiz-cihaz-sistemleri-olcutler-633d4ca68c0b1.pdf |
 | 15 | FTM Teknik Ölçütler (2022; BTK Kurul Kararı 23.09.2022, 2022/İK-SYD/245 — yürürlükte) | https://www.btk.gov.tr/frekans-tahsisinden-muaf-telsiz-cihaz-ve-sistemleri |
-| 16 | TRAC Tüzüğü | https://trac.org.tr/ |
+| 16 | TRAC Tüzüğü (22.04.2018 tarihli Genel Kurulda kabul edilen metin) | https://trac.org.tr/uploads/doc/3370740-22042018-tarihli-tuzuk.pdf |
 | 17 | Gümrük Yönetmeliği — Ek-71 (Geçici İhracat) | https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.13472.htm |
 | 18 | T.C. Anayasası — Md.22 (2709) | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2709.pdf |
 | 19 | ITU Radio Regulations — Md.25 | https://www.itu.int/pub/R-REG-RR |
@@ -31,7 +31,7 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 
 *Not: 7, 9 ve 10 numaralı maddeler mülga/konsolide olduğundan, 15 numaralı madde Resmî Gazete'de değil Kurum internet sitesinde yayımlandığından en yakın resmî kaynağa yönlendirilmiştir. 15 numaralı madde önceki sürümlerde "taslak" olarak gösteriliyordu; Kurul kararı ölçütleri onaylamış ve yayımlanmasına karar vermiştir.*
 
-## Tablo A v1.2-v1.3 düzeltmelerinde kullanılan ek birincil kaynaklar
+## Tablo A düzeltmelerinde (v1.2 ve sonrası) kullanılan ek birincil kaynaklar
 
 | Konu | Kaynak |
 |------|--------|
@@ -49,6 +49,8 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 | 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu (Md.2-4, 10) | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2911.pdf |
 | İBB Kamu Hizmet Envanteri — Park ve Bahçeler Dairesi Başkanlığı (2026; sıra 5, 12 ve 28: etkinlik/aktivite izinleri) | https://uploads.ibb.istanbul/uploads/KHE_Park_Bahceler_DB_2026_25076fa2d5.pdf |
 | İBB Deniz Hizmetleri — Kıyı ve plaj etkinlikleri başvuru sayfası (halka açık etkinliklerde mülki idare) | https://cevre.ibb.istanbul/deniz-hizmetleri-sube-mudurlugu/kiyi-ve-plaj-temizlik-etkinlikleri-basvuru-sayfasi/ |
+| 4721 sayılı Türk Medeni Kanunu, Md.56-60 (dernek tanımı, kurma hakkı, tüzük, tüzel kişiliğin kazanılması) | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.4721.pdf |
+| 5253 sayılı Dernekler Kanunu, Md.2-5 (tanımlar: dernek, platform, şube; kurma hakkı; tüzük; uluslararası faaliyet) | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5253.pdf |
 | FT8/FT4 protokolü, QEX Temmuz/Ağustos 2020 | https://wsjt.sourceforge.io/FT4_FT8_QEX.pdf |
 | Winlink Open B2F protokolü | https://winlink.org/B2F |
 | FCC DA 13-1918 (RM-11699 şifreleme dilekçesinin reddi) | https://docs.fcc.gov/public/attachments/DA-13-1918A1.txt |

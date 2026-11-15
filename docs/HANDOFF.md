@@ -1,8 +1,29 @@
 # Devir Notu
 
-Son güncelleme: 11 Ekim 2026
+Son güncelleme: 15 Kasım 2026
 
 ## Nerede kalındı
+
+**15 Kasım 2026 — Sürüm 1.13: dernek mevzuatı atıfları (Tablo A Analiz v1.6, Envanter v1.6).**
+Kullanıcı TRAC tüzüğü, Dernekler Kanunu ve Medeni Kanun'un referanslarda olup olmadığını sordu.
+Durum şuydu: yalnız TRAC Tüzüğü vardı (ana sayfa bağlantısıyla); 4721 ve 5253 hiçbir belgede
+geçmiyordu. Birincil metinden okunanlar: TMK Md.56-62, 5253 Md.1-5 (mevzuat.gov.tr iframe), TRAC
+Tüzüğü'nün 19 sayfalık PDF'inin tamamı. GA-CROSS'un "TR Mevzuatı" metnine (Analiz ve Envanter
+"Gri Alanlar" E13) dernek ve tüzel kişilik tanımı eklendi; sorun metni ve talep **bilerek**
+değişmedi. Tablo B, Oy Pusulası, Sunum ve `maddeler.json` dokunulmadı.
+
+TRAC Tüzüğü'nde not edilenler (yalnız Envanter satırına kısaca işlendi): Md.2/c röle kurmayı
+dernek amacı sayıyor, Md.52 ve Md.57 şubelerin röle ruhsat işlemlerini düzenliyor, kapakta IARU
+üyeliği için 07.12.1995 tarihli 95/7671 sayılı BKK anılıyor. **Doğrulanmadı:** bu BKK Resmî
+Gazete'den okunmadı. Ayrıca tüzükte kamu yararı kararının numarası kapakta "90/1741", Md.1'de
+"91/1741" yazıyor; bu tutarsızlık belgelere işlenmedi. **Tarafsızlık notu:** tüzükte üyelerin
+başka bir derneğe üye olmasını kısıtlayan Md.7/ı gibi hükümler var; konuyla (röle hükümleri)
+doğrudan ilgili olmadıkları için belgelere alınmadı. Bunları eklemek bir derneğin iç düzenini
+tartışmaya açmak olur; eklenecekse kullanıcıya sorulmalı.
+
+**Tuzak:** `curl` mevzuat.gov.tr'nin PDF bağlantılarında zaman aşımına uğruyor. Bağlantıyı
+yerleşik tarayıcıda mevzuat.gov.tr sayfası açıkken `fetch` ile denetleyin; 4721, 5253 ve 2911
+için 200 döndü.
 
 **11 Ekim 2026 — Sürüm 1.12: GA-POTA (Tablo A v1.5, Tablo B v1.7).** Kullanıcının paylaştığı İBB
 kaynakları (Park ve Bahçeler Kamu Hizmet Envanteri 2026, Deniz Hizmetleri kıyı etkinlikleri sayfası)
