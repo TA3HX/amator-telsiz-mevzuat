@@ -274,7 +274,7 @@
 <script>
 // Oylamanin acik/kapali oldugu tek yerde tutulur: Worker'daki OYLAMA_ACIK.
 // Ana sayfa durumu oradan ogrenir; HTML'de sabit "acik" ibaresi tutulmaz.
-fetch("https://uzlasi-oylama.heo-520.workers.dev/sonuc", { cache: "no-store" })
+fetch("https://uzlasi-oylama.ta3hx.workers.dev/sonuc", { cache: "no-store" })
   .then((r) => r.json())
   .then((v) => {
     if (!v.acik) return;                       // kapaliysa notr metin kalir
