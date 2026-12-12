@@ -2,7 +2,7 @@
 
 **Sürüm 1.13 · 15 Kasım 2026**
 
-**Yayın sayfası:** <https://ta3hrj.github.io/amator-telsiz-mevzuat/> — belgelerin indirme sayfası ve uzlaşı oylaması.
+**Yayın sayfası:** <https://mevzuat.aprsagent.com/> — belgelerin indirme sayfası ve uzlaşı oylaması.
 
 Türkiye'de amatör telsizciliğe (amatör radyoculuğa) gönül vermiş kişilerin **bireysel iyi niyetiyle** ve **camiaya katkı
 amacıyla** yürüttüğü, tarafsız bir mevzuat inceleme çalışması. Amatör telsizciliğe ilişkin dağınık
@@ -69,8 +69,8 @@ Kuruma giden talep sayısı 22'den 20'ye indi.
 | **Tablo A — Mevzuat Envanteri (v1.6)** | 24 maddelik mevzuat envanteri + resmî kaynak linkleri + gri alanlar tablosu |
 | **Tablo B — Kurumlara Talep Yazıları (v1.7, taslak)** | Uzlaşı oylaması sonuçlarına göre revize, madde atıfları birincil metinlerden doğrulandı; kuruma giden 20 talep + örnek başvuru taslakları; ayrıca oylamaya girmemiş 1 öneri (GA-REMOTE) ayrı bölümde |
 | **Uzlaşı Oy Pusulası (v1.3)** | Her gri alan için topluluk oylama pusulası (A/B/C/D/E) |
-| **index.html** | İndirme sayfası — yayında: [ta3hrj.github.io/amator-telsiz-mevzuat](https://ta3hrj.github.io/amator-telsiz-mevzuat/) |
-| **oylama.html** | Uzlaşı oylaması — [oylama sayfası](https://ta3hrj.github.io/amator-telsiz-mevzuat/oylama.html) |
+| **index.html** | İndirme sayfası — yayında: [mevzuat.aprsagent.com](https://mevzuat.aprsagent.com/) |
+| **oylama.html** | Uzlaşı oylaması — [oylama sayfası](https://mevzuat.aprsagent.com/oylama.html) |
 | **Uzlaşı Oylaması — Sayım Raporu (v1.0)** | 50 pusulanın madde madde sonucu, sayım usulü ve topluluk tercihleri |
 | **Uzlaşı Oylaması — Ham Veri (CSV)** | Tüm oyların zaman damgalı ham dökümü; kimlik içermez |
 

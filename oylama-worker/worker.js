@@ -9,6 +9,7 @@
  */
 
 const IZIN_VERILEN = [
+  "https://mevzuat.aprsagent.com",
   "https://ta3hrj.github.io",
   "http://localhost:8080",
 ];
