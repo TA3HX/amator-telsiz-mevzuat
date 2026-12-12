@@ -7,10 +7,10 @@ Son güncelleme: 12 Aralık 2026
 **12 Aralık 2026 — Yayın adresi https://mevzuat.aprsagent.com/ oldu.** GitHub kullanıcı adı
 TA3HRJ → TA3HX değişecek; `ta3hrj.github.io/...` Pages adresleri kullanıcı adına bağlı ve
 yönlenmiyor. GoDaddy CNAME `mevzuat` → `ta3hrj.github.io`, kökte `CNAME` dosyası; eski adres 301
-ile yeni adrese gider. Worker'ın `IZIN_VERILEN` dizisine yeni köken eklendi, eskisi duruyor.
+ile yeni adrese gider. Worker'ın `IZIN_VERILEN` dizisine yeni köken eklendi, eskisi duruyor (depoda ve canlıda; panodan, sürüm fd0b3e27, `OYLAMA_ACIK` korundu, yeni adreste rozet "Oylama şu an kapalı" okunuyor). GitHub kullanıcı adı aynı gün TA3HX oldu; CNAME hedefi `ta3hx.github.io`.
 **Bilerek dokunulmayanlar:** Sunum v1.3 (`.pptx`) ve CHANGELOG'daki eski oylama bağlantısı —
 yayımlanmış/tarihsel metin; eski adresi ad değişikliğinden sonra TA3HRJ adına açılacak
-yönlendirme yaşatacak. Ad değişince CNAME hedefi `ta3hx.github.io` yapılmalı.
+yönlendirme yaşatacak.
 
 
 **15 Kasım 2026 — Sürüm 1.13: dernek mevzuatı atıfları (Tablo A Analiz v1.6, Envanter v1.6).**
