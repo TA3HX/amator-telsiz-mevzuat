@@ -4,6 +4,16 @@ Son güncelleme: 17 Aralık 2026
 
 ## Nerede kalındı
 
+**18 Aralık 2026 — Kanal Planı v1.1 (proje 1.15), commit bekliyor.**
+- Kullanıcı "ızgara dışı ne demek" diye sordu.
+  - Kutulardaki etiket artık nedeni yazıyor.
+  - "IARU no" açıklama kutusu eklendi.
+- Taslak .xlsx Sayfa1 düzeninde yan yana kanal tablosu eklendi. Başlıklarda [n] kaynak bağlantıları var.
+- **Tuzak:** v1.0, 2 m'de 145 MHz altını ve 70 cm'de 432–433 MHz'i "ızgara dışı" ya da U-numaralı gösteriyordu.
+  - IARU bu aralıklarda FM kanalı numaralandırmıyor.
+  - Numara üretmeden önce El Kitabı'ndaki "FM channel numbering" notlarına bak (v10.03 s.65).
+- v1.0 dosyası artık v1.1'e meta-refresh ile yönlendiriyor. 17.12'de paylaşılmış bağlantılar kırılmasın diye.
+
 **17 Aralık 2026 — Yeni sayfa: `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` (commit edilmedi).**
 Kaynak, kullanıcının 07.07.2024 tarihli taslağı (Dropbox'ta, `Amatör VHF-UHF FM-DV Band Planı TR 2024 - TA3HRJ.xlsx`).
 Taslağın her satırı BTK TAD08-01-04/05, FTM Tablo 25 ve IARU R1 VHF Handbook v10.03 ile karşılaştırıldı.

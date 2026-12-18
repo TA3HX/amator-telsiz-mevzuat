@@ -1,5 +1,24 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.15 — 18 Aralık 2026
+
+**Kanal Planı v1.1: taslaktaki düzende kanal tablosu ve "IARU no" açıklaması.**
+
+- **Kanal tablosu eklendi.** Taslak .xlsx'in ilk sayfasındaki düzenle, her bant için simpleks,
+  Echolink ve röle kanalları yan yana (#, telsiz RX/TX, yorum). Bant ve sütun başlıklarındaki köşeli
+  parantezli sayılar sayfanın Kaynaklar listesine bağlanır.
+- **"IARU ızgarası dışında" ifadesi kaldırıldı.** Okuyucu geri bildirimi: açıklamasız anlaşılmıyordu.
+  2 m Echolink kanalları (144.875–144.9625) için bu ifade yanlıştı da: IARU FM kanallarını 145.000 MHz
+  altında hiç numaralandırmaz, yani bu frekanslar ızgara dışı değil, numaralandırılan aralığın
+  dışındadır. Artık her kutuda nedeni yazıyor: 10 kHz adımına düşmüyor (6 m), 51/145 MHz altı
+  numaralandırılmaz, 432–433 MHz'de FM kanalı tanımlanmaz (70 cm Echolink; v1.0 bu kanallara
+  hatalı olarak U-numarası veriyordu). Kanal adlandırma kuralını (F/V/U, röle için R) anlatan bir
+  açıklama kutusu eklendi; kaynak IARU R1 VHF Handbook v10.03, FM kanal numaralandırması.
+- **Eski adres.** `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` artık v1.1'e yönlendiren kısa bir sayfa.
+  BTK/IARU uyum değerlendirmeleri (23/6/1) değişmedi.
+
+---
+
 ## Sürüm 1.14 — 17 Aralık 2026
 
 **Yeni belge: VHF/UHF FM ve Sayısal Ses Kanal Planı (öneri, v1.0).**
