@@ -1,6 +1,6 @@
 # Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması
 
-**Sürüm 1.13 · 15 Kasım 2026**
+**Sürüm 1.14 · 17 Aralık 2026**
 
 **Yayın sayfası:** <https://mevzuat.aprsagent.com/> — belgelerin indirme sayfası ve uzlaşı oylaması.
 
@@ -71,6 +71,7 @@ Kuruma giden talep sayısı 22'den 20'ye indi.
 | **Uzlaşı Oy Pusulası (v1.3)** | Her gri alan için topluluk oylama pusulası (A/B/C/D/E) |
 | **index.html** | İndirme sayfası — yayında: [mevzuat.aprsagent.com](https://mevzuat.aprsagent.com/) |
 | **oylama.html** | Uzlaşı oylaması — [oylama sayfası](https://mevzuat.aprsagent.com/oylama.html) |
+| **VHF/UHF FM ve Sayısal Ses Kanal Planı (v1.0, öneri)** | 6 m, 2 m, 70 cm kanal planı önerisi; her satır BTK TAD, FTM Tablo 25 ve IARU R1 VHF El Kitabı v10.03 ile karşılaştırmalı — [sayfa](https://mevzuat.aprsagent.com/VHF_UHF_FM_DV_Kanal_Plani_v1.0.html) |
 | **Uzlaşı Oylaması — Sayım Raporu (v1.0)** | 50 pusulanın madde madde sonucu, sayım usulü ve topluluk tercihleri |
 | **Uzlaşı Oylaması — Ham Veri (CSV)** | Tüm oyların zaman damgalı ham dökümü; kimlik içermez |
 

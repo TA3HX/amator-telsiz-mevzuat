@@ -1,8 +1,28 @@
 # Devir Notu
 
-Son güncelleme: 12 Aralık 2026
+Son güncelleme: 17 Aralık 2026
 
 ## Nerede kalındı
+
+**17 Aralık 2026 — Yeni sayfa: `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` (commit edilmedi).**
+Kaynak, kullanıcının 07.07.2024 tarihli taslağı (Dropbox'ta, `Amatör VHF-UHF FM-DV Band Planı TR 2024 - TA3HRJ.xlsx`).
+Taslağın her satırı BTK TAD08-01-04/05, FTM Tablo 25 ve IARU R1 VHF Handbook v10.03 ile karşılaştırıldı.
+Sayfada her satır için BTK ve IARU uyumu ayrı ayrı etiketli: 23 uyumlu, 6 kısmi, 1 dayanak yok.
+Önemli bulgular:
+- 6 m röle BTK belgelerinde tanımlı değil.
+- 50 MHz güç sınırı TAD'de 75 W, FTM'de 100 W.
+- 70 cm'de yalnız altı bölüt var; taslaktaki "430-440 MHz" başlığı düzeltildi.
+- 2 m ve 70 cm'deki Echolink yerleşimi IARU önerisinden farklı.
+- IARU 50 MHz kanal adımı 10 kHz, taslakta 12,5 kHz.
+- Kaynakçada mülga yönetmelik vardı; v9.01 yerine v10.03 kullanıldı; "Tablo-26" aslında Tablo 25.
+
+**Tuzaklar:**
+- `btk.gov.tr/uploads/pages/amator-sistemleri-tad.pdf` 17.12'de 404 verdi. Doğrulama arşivdeki TAD2021 kopyasıyla yapıldı.
+- IARU Handbook'un pdftotext çıktısında sütunlar karışıyor. Kanal/bölüt eşlemesi `VHF-Bandplan.pdf` ve `UHF-Bandplan.pdf` (2020) ile çapraz okundu.
+
+**Açık:**
+- Ana sayfa bağlantısını `aprs-agent` oturumu ekledi (index.html, "Belgeler" listesi, `.web` etiketi). Sürüm 1.14, CHANGELOG ve README bu oturumda işlendi. **Aile teması uygulanmadı:** `_shared/aprsagent-site-standardi/README.md` mevzuat sitesini tarafsızlık gereği bilerek "aile dışı" sayıyor; temanın uygulanıp uygulanmayacağı kullanıcının kararı.
+- Bu sayfa için BTK'nın yayımlanmış bir kanal/Echolink planı bulunamadı. FTM Md.22(12) "Kurum tarafından yapılan frekans planlamasına uyulur" diyor; böyle bir plan çıkarsa sayfa ona göre güncellenmeli.
 
 **12 Aralık 2026 — Yayın adresi https://mevzuat.aprsagent.com/ oldu.** GitHub kullanıcı adı
 TA3HRJ → TA3HX değişecek; `ta3hrj.github.io/...` Pages adresleri kullanıcı adına bağlı ve

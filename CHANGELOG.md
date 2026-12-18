@@ -1,5 +1,35 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.14 — 17 Aralık 2026
+
+**Yeni belge: VHF/UHF FM ve Sayısal Ses Kanal Planı (öneri, v1.0).**
+
+- **Kaynak.** TA3HRJ'nin 07.07.2024 tarihli taslak band planı (.xlsx) satır satır birincil
+  kaynaklarla karşılaştırıldı ve `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` olarak yayımlandı. Birincil
+  kaynaklar:
+  - BTK Amatör Sistemleri TAD08-01-04 ve TAD08-01-05;
+  - FTM Teknik Ölçütleri Md.22 ve Tablo 25;
+  - Telsiz Ekipmanları Yönetmeliği Ek-1;
+  - IARU R1 VHF Handbook v10.03 ve 2020 VHF/UHF band planları.
+- **Uyum işaretleri.** Her kanal grubu BTK'ya ve IARU'ya göre ayrı ayrı işaretlendi: 23 uyumlu,
+  6 kısmi, 1 dayanak yok (6 m röle, TAD'de 50 MHz için röle uygulaması tanımlı değil).
+- **Taslağa göre düzeltmeler.**
+  - 70 cm başlığı "430–440 MHz" yerine Türkiye'deki altı bölüt oldu.
+  - "Band genişliği" ifadesi "kanal aralığı" olarak düzeltildi.
+  - Mülga Amatör Telsizcilik Yönetmeliği kaynakçadan çıkarıldı.
+  - IARU El Kitabı v9.01 yerine v10.03 esas alındı.
+  - "Tablo-26" atfı yerine tablo başlığındaki "Tablo 25" kullanıldı.
+- **Farklılık notları.** Aşağıdaki konular hükme bağlanmadan not edildi:
+  - 50 MHz güç sınırı: TAD 75 W, FTM 100 W;
+  - 2 m ve 70 cm'de Echolink yerleşimi ile IARU önerisi arasındaki fark;
+  - 6 m kanal adımı: IARU'da 10 kHz, taslakta 12,5 kHz.
+- **Sayfanın niteliği.** Sayfa resmî bir kanal planı olmadığını belirtir. FTM Md.22(12) uyarınca
+  internet-telsiz arayüzü kullanan faaliyetler için Kurum planlaması esastır.
+- **Ana sayfa ve README.** Ana sayfanın "Belgeler" listesine bağlantı eklendi, README içindekiler
+  tablosu güncellendi.
+
+---
+
 ## Sürüm 1.13 — 15 Kasım 2026
 
 **Dernek mevzuatı atıfları ve TRAC Tüzüğü satırı (Tablo A Analiz v1.6, Envanter v1.6).**
