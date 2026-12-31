@@ -203,7 +203,7 @@ yazılı görüşe indirildi, GA-BAND-1'de iki talep birlikte iletiliyor. Kuruma
 ## Açık kalanlar
 
 1. **Kurum başvuruları** Tablo B v1.8'deki taslaklarla yapılacak ve süreç kamuya açık izlenecek.
-2. **Issue #2 GitHub'da açık.** Kalan kısmı Düzeltme Notu ile karşılandı; 1.16 yayımlanınca kapatılabilir.
+2. **Issue #2 kapandı (31.12.2026).** Kalan kısmı Düzeltme Notu ile karşılandı.
 3. **23 cm bandı.** ECC/DEC/(25)01'in Türkiye'de uygulanıp uygulanmayacağı izlenmeli. Talebe dönüştürülecekse bir sonraki oylama
    turuna veya Tablo B'nin 4. bölümüne girmeli.
 4. **Denetlenmeyenler:** diğer ülkelere (DE, US, GB vb.) ilişkin sütunlar 1.16'da yeniden okunmadı; KEGM ve BTK'nın 2027 ücret
