@@ -17,6 +17,8 @@ Güncel dosyalar: `Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0` (.pdf, .docx), `A
   değişikliği 15.01.2025, Ek-71 kuralı aynı.
 - **Tuzak:** 1.16'da "yeni düzenleme yok" denen GA-POTA'da 2873 sayılı Kanun değişmişti. Bir konuya "değişmedi" demeden önce
   dayandığı her kanunun değişiklik tablosuna ayrı ayrı bakılmalı. Kanunda geçmeyen yasak, yorum olarak işaretlenmeli.
+- aprsagent.com ana sayfasında bu siteye bağlanan bir kart var. Karttaki "22 soru", "65 sayfa" ve "4 sayfa" elle yazılı;
+  bu sayılar değişirse kart da güncellenmeli.
 
 **31 Aralık 2026 — Sürüm 1.16: kaynak denetimi, 22 konunun yeniden değerlendirilmesi, Konu Haritası.**
 O sürümün dosyaları: Analiz v1.7, Envanter v1.7, Tablo B v1.8, Kanal Planı v1.2, `Konu_Haritasi_v1.0.html`,
