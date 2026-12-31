@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konu Haritası — Amatör Telsizcilik Mevzuatı bir bakışta (Sürüm 1.0)</title>
+<meta name="description" content="Türkiye'de amatör telsizcilik mevzuatındaki 22 gri alan: kısa soru ve yanıtlar, hangi sorunun yanıtı hangi düzenlemede, belge sınıfı ve bant tablosu, uzlaşı oylaması ısı haritası, mevzuat zaman çizelgesi.">
+<style>
+  :root{ --navy:#1f3864; --blue:#2e75b6; --bg:#f6f8fb; --card:#fff; --line:#e2e8f0; --ink:#1f2933; --muted:#5b6673; }
+  *{ box-sizing:border-box; min-width:0; }
+  body{ margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; overflow-x:clip; }
+  .wrap{ max-width:1000px; margin:0 auto; padding:32px 18px 64px; }
+  header{ text-align:center; }
+  h1{ color:var(--navy); font-size:clamp(1.45rem,3.6vw,2rem); line-height:1.15; margin:.1rem 0 .5rem; }
+  .sub{ color:var(--blue); margin:0 auto 10px; max-width:720px; }
+  .badge{ display:inline-block; background:var(--navy); color:#fff; font-size:.78rem; font-weight:600; padding:3px 12px; border-radius:20px; }
+  nav{ display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:18px 0 0; }
+  nav a{ background:var(--card); border:1px solid var(--line); border-radius:20px; padding:7px 14px; text-decoration:none; font-size:.88rem; }
+  a{ color:#22639e; }
+  h2{ font-size:1.18rem; color:var(--navy); border-bottom:2px solid var(--blue); padding-bottom:6px; margin:44px 0 10px; scroll-margin-top:12px; }
+  h2 + p{ margin-top:0; }
+  .not{ color:var(--muted); font-size:.85rem; }
+  .kutu{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:12px 0; }
+  .scroll{ overflow-x:auto; }
+  :focus-visible{ outline:3px solid #f0a32c; outline-offset:2px; }
+
+  /* konu kartları */
+  .suz{ display:flex; flex-wrap:wrap; gap:10px; align-items:end; margin:12px 0; }
+  .suz label{ font-size:.8rem; color:var(--muted); display:grid; gap:3px; flex:1 1 170px; }
+  .suz select,.suz input{ font:inherit; font-size:1rem; padding:8px 10px; border:1px solid #b9c6d6; border-radius:8px; background:#fff; color:var(--ink); width:100%; min-height:42px; }
+  .kartlar{ display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:12px; }
+  .kart{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; display:flex; flex-direction:column; scroll-margin-top:12px; }
+  .kart .ust{ display:flex; justify-content:space-between; gap:8px; align-items:center; font-size:.78rem; color:var(--muted); }
+  .kart .kod{ font-weight:700; color:var(--navy); }
+  .kart h3{ font-size:1rem; line-height:1.3; margin:8px 0 6px; color:var(--navy); }
+  .kart p{ margin:0 0 8px; font-size:.92rem; }
+  .kart dl{ margin:auto 0 0; font-size:.8rem; border-top:1px solid var(--line); padding-top:8px; display:grid; grid-template-columns:auto 1fr; gap:2px 10px; }
+  .kart dt{ color:var(--muted); } .kart dd{ margin:0; }
+  .kart details{ font-size:.86rem; margin:0 0 8px; } .kart summary{ cursor:pointer; color:#22639e; padding:4px 0; }
+  .im{ display:inline-block; border-radius:6px; padding:1px 8px; font-size:.76rem; font-weight:600; white-space:nowrap; color:var(--ink); border:1px solid; }
+  .im.ayni{ background:#eef2f6; border-color:#c5d0dc; } .im.dayanak{ background:#e3eefa; border-color:#8fb8e0; }
+  .im.yanit{ background:#fff1d6; border-color:#e0a63c; } .im.yeni{ background:#e6f5ec; border-color:#7fc39b; }
+
+  /* tablolar */
+  table{ border-collapse:separate; border-spacing:0; width:100%; font-size:.86rem; }
+  caption{ text-align:left; color:var(--muted); font-size:.84rem; padding:0 0 8px; }
+  th{ color:var(--navy); font-weight:600; text-align:left; font-size:.8rem; line-height:1.25; vertical-align:bottom; }
+  th,td{ padding:7px 8px; border-bottom:1px solid var(--line); }
+  tbody th{ font-size:.86rem; font-weight:600; vertical-align:middle; }
+  .soruT td{ text-align:center; font-size:.78rem; line-height:1.25; }
+  .soruT td.a{ background:#2a64a5; color:#fff; font-weight:600; }
+  .soruT td.y{ background:#dbe9f8; }
+  .soruT td,.isi td.h,.sinifT td{ border:2px solid var(--card); border-radius:6px; }
+  .soruT{ min-width:900px; } .soruT tbody th{ width:190px; }
+  .sinifT{ min-width:560px; } .sinifT td{ text-align:center; width:20%; }
+  .sinifT td.t{ background:#2a64a5; color:#fff; font-weight:600; } .sinifT td.s{ background:#dbe9f8; } .sinifT td.o{ color:var(--muted); }
+  .isi{ min-width:680px; } .isi td.h{ text-align:center; font-variant-numeric:tabular-nums; width:11%; height:34px; padding:4px; position:relative; }
+  .isi td.h b{ font-weight:700; } .isi td.n{ text-align:right; font-variant-numeric:tabular-nums; color:var(--muted); }
+  .isi tbody th small,.soruT tbody th small{ display:block; font-weight:400; color:var(--muted); }
+  .kazanan::after{ content:"●"; font-size:.6rem; position:absolute; right:7px; top:3px; }
+  .olcek{ display:flex; flex-wrap:wrap; gap:6px 14px; align-items:center; font-size:.8rem; color:var(--muted); margin:8px 0 0; }
+  .olcek i{ display:inline-block; width:26px; height:13px; border-radius:3px; vertical-align:-2px; margin-right:5px; }
+  #ipucu{ position:fixed; z-index:9; pointer-events:none; background:#1f2933; color:#fff; font-size:.82rem; line-height:1.4; padding:7px 10px; border-radius:7px; max-width:270px; }
+
+  svg{ display:block; width:100%; height:auto; }
+  svg text{ font-family:inherit; }
+  .cizim{ min-width:640px; }
+  footer{ text-align:center; color:var(--muted); font-size:.8rem; margin-top:44px; }
+  .belge td:first-child{ width:42%; }
+  @media(max-width:600px){ .kartlar{ grid-template-columns:1fr; } .kaydir::before{ content:"Tabloyu yana kaydırın →"; display:block; font-size:.78rem; color:var(--muted); margin:0 0 6px; position:sticky; left:0; } }
+  @media print{ nav,.suz{ display:none; } body{ background:#fff; } .kart,.kutu{ break-inside:avoid; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Konu Haritası</h1>
+  <p class="sub">Türkiye’de amatör telsizcilik mevzuatı: 22 gri alan, kısa yanıtları, dayanakları ve oylama sonuçları tek sayfada</p>
+  <p><span class="badge">Sürüm 1.0 · 31 Aralık 2026</span></p>
+  <nav aria-label="Sayfa bölümleri">
+    <a href="index.html">← Ana sayfa</a><a href="#konular">Konular</a><a href="#nerede">Yanıt nerede?</a><a href="#sinif">Sınıf ve bant</a>
+    <a href="#frekans">433 MHz ve 23 cm</a><a href="#zaman">Zaman çizelgesi</a><a href="#oylama">Oylama</a><a href="#belgeler">Belgeler</a>
+  </nav>
+</header>
+
+<div class="kutu" style="margin-top:24px">
+  Bu sayfa, ayrıntısı <a href="Amator_Telsizcilik_Tablo_A_Mevzuat_Analizi_v1.7.docx">Tablo A — Mevzuat Analizi</a>’nde bulunan bilgiyi
+  soru üzerinden bulmayı kolaylaştırır. Kaynaklar 31 Aralık 2026 itibarıyla denetlenmiştir. Kısa yanıtlar özettir ve
+  <strong>hukuki tavsiye değildir</strong>; çalışma hiçbir kurumun veya derneğin resmî görüşünü temsil etmez.
+</div>
+
+<h2 id="konular">Konular: soru ve kısa yanıt</h2>
+<p>Her kart bir gri alandır. Köşedeki etiket, konunun Aralık 2026’da güncel kaynaklarla yeniden değerlendirilmesinin sonucunu gösterir. <span id="ozetDurum"></span></p>
+<div class="suz">
+  <label>Ara<input id="ara" type="search" placeholder="ör. anten, röle, 433" autocomplete="off"></label>
+  <label>Başlık<select id="kume"></select></label>
+  <label>Yeniden değerlendirme<select id="durum"></select></label>
+</div>
+<p class="not" id="say" aria-live="polite"></p>
+<div class="kartlar" id="kartlar"></div>
+
+<h2 id="nerede">Hangi sorunun yanıtı hangi düzenlemede?</h2>
+<p>Satırdan sorunuzu bulun. Koyu kutu ilk bakılacak yeri, açık kutu onu tamamlayan hükmü gösterir.</p>
+<div class="kutu scroll kaydir"><div id="soruKutu"></div></div>
+
+<h2 id="sinif">Belge sınıfına göre bant ve güç</h2>
+<p>Kaynak: BTK FTM Teknik Ölçütler Md.22 ve Tablo 25 (Kurul Kararı 23.09.2022). Değerler verici çıkış gücüdür; aksi yazılmışsa e.i.r.p.</p>
+<div class="kutu scroll kaydir"><div id="sinifKutu"></div></div>
+<p class="not">B ve C sınıfı, sorumlu operatörün gözetiminde A sınıfı bir istasyonda ya da dernek, okul gibi kurumların istasyonunda tüm bantları
+  kullanabilir (Md.22 §10). Frekans modülasyonlu el telsizlerinde sınır bütün sınıflar için 5 W’tır (144-146 MHz satırı). 50-52 MHz için BTK’nın
+  TAD belgesi 75 W, Tablo 25 ise 100 W yazar.</p>
+
+<h2 id="frekans">İki örnek: 433 MHz ve 23 cm</h2>
+<p><strong>433 MHz’de iki ayrı rejim var.</strong> Kısa mesafe cihazları (SRD) 433,05-434,79 MHz’de 10 mW ile lisanssız çalışır. Amatöre açık bölüt
+  bunun yalnız 433,400-433,575 MHz kısmıdır. LoRa-APRS’te yaygın olan 433,775 MHz bu bölütün dışında kalır.</p>
+<div class="kutu scroll kaydir"><svg class="cizim" id="s433" viewBox="0 0 900 178" role="img" aria-label="433 MHz: SRD bandı 433,05 ile 434,79 MHz arasında; amatör bölüt 433,400 ile 433,575 MHz arasında; LoRa-APRS frekansı 433,775 MHz amatör bölütün dışında"></svg></div>
+<p style="margin-top:22px"><strong>23 cm bandında CEPT yeni sınırlar getirdi.</strong> ECC/DEC/(25)01 (27 Haziran 2025), Galileo uydu konumlamasını korumak için bu bandı amatöre açan CEPT
+  idarelerine 1258-1300 MHz’de aşağıdaki üst sınırları koyar. Türkiye’nin Kararı uyguladığına ilişkin bir belge bulunamadı; yürürlükteki
+  Tablo 25 bandın tamamında 75 W / 400 W p.e.p. yazar. Bu bir gözlemdir; oylanmamış ve talebe dönüştürülmemiştir.</p>
+<div class="kutu scroll kaydir"><svg class="cizim" id="s23" viewBox="0 0 900 196" role="img" aria-label="23 cm bandı: 1240-1258 MHz Karar kapsamı dışında; 1258-1296 MHz en çok eksi 17 dBW e.i.r.p., 20 miliwatt; 1296-1298 MHz 17 dBW verici gücü, 50 watt; 1298-1300 MHz 22 dBW, 158 watt"></svg></div>
+<p class="not">Dar bantlı (en çok 150 kHz) yer istasyonları için Ek 1 değerleridir. Dünya-Ay-Dünya, amatör uydu ve geniş bantlı yayınlar için Kararda ayrı sınırlar vardır.
+  Kaynak: <a href="https://docdb.cept.org/download/4810">ECC/DEC/(25)01</a>.</p>
+
+<h2 id="zaman">Mevzuat zaman çizelgesi</h2>
+<p>Çubuklar düzenlemelerin yürürlük süresini gösterir. Amatör telsizciliğe özgü yönetmelik yalnız 2004-2009 arasında yürürlükte kaldı.</p>
+<div class="kutu scroll kaydir"><svg class="cizim" id="sZaman" viewBox="0 0 900 400" role="img" aria-label="Mevzuat zaman çizelgesi; veriler aşağıdaki tabloda"></svg></div>
+<details class="kutu"><summary>Tablo olarak göster</summary><div class="scroll"><table id="zamanT"></table></div></details>
+
+<h2 id="oylama">Uzlaşı oylaması: seçeneklere göre dağılım</h2>
+<p>9 Ağustos – 8 Eylül 2026 arasında 50 pusulayla oylandı. Kutudaki sayı oy sayısıdır; renk, maddeye katılan pusulaların yüzde kaçının o seçeneği
+  işaretlediğini gösterir. ● en çok oy alan seçenektir.</p>
+<div class="kutu scroll kaydir"><div id="isiKutu"></div>
+  <div class="olcek" id="olcek"></div></div>
+<p class="not">Bir pusulada birden çok seçenek işaretlenebildiği için satır toplamı katılımı aşabilir. Oylama bağlayıcı değildir ve kimlik istenmediği için sayılar “kaç kişi” değil
+  “kaç oy” olarak okunmalıdır. Ayrıntı: <a href="https://github.com/TA3HX/amator-telsiz-mevzuat/blob/main/Uzlasi_Oylamasi_Sayim_Raporu_v1.0.md">Sayım Raporu</a>.</p>
+
+<h2 id="belgeler">Hangi belgeyi açmalıyım?</h2>
+<div class="kutu"><table class="belge"><thead><tr><th>İhtiyacınız</th><th>Belge</th></tr></thead><tbody>
+  <tr><td>Bir konunun gerekçesini, dayanağını ve ülke karşılaştırmasını okumak</td><td><a href="Amator_Telsizcilik_Tablo_A_Mevzuat_Analizi_v1.7.docx">Tablo A — Mevzuat Analizi (Word)</a></td></tr>
+  <tr><td>Bir kanun veya yönetmeliğin künyesini, resmî bağlantısını bulmak</td><td><a href="Amator_Telsizcilik_Tablo_A_Mevzuat_Envanteri_v1.7.xlsx">Tablo A — Mevzuat Envanteri (Excel)</a></td></tr>
+  <tr><td>Kuruma gönderilecek yazının taslağını almak</td><td><a href="Amator_Telsizcilik_Tablo_B_Kurum_Talep_Yazilari_Taslak_v1.8.docx">Tablo B — Talep Yazıları (Word)</a></td></tr>
+  <tr><td>VHF/UHF’de hangi kanalın ne için kullanıldığına bakmak</td><td><a href="VHF_UHF_FM_DV_Kanal_Plani_v1.2.html">Kanal Planı önerisi (web)</a></td></tr>
+  <tr><td>Oylamada sorulan metni ve sonradan bulunan yanlışları görmek</td><td><a href="Amator_Telsizcilik_Uzlasi_Oy_Pusulasi_v1.3.docx">Oy Pusulası</a> ve <a href="https://github.com/TA3HX/amator-telsiz-mevzuat/blob/main/Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md">Düzeltme Notu</a></td></tr>
+</tbody></table></div>
+
+<footer>Hiçbir kurumun veya derneğin resmî görüşünü temsil etmez · Metinler Claude (Anthropic) yapay zekâsı desteğiyle hazırlanmıştır ·
+  <a href="https://github.com/TA3HX/amator-telsiz-mevzuat">Düzeltme ve öneriler</a></footer>
+</div>
+<div id="ipucu" hidden></div>
+
+<script>
+{
+  const KONU = [{"kod": "GA-1", "ad": "Tek yönetmelik", "soru": "Amatör telsizciliğin tek bir yönetmeliği var mı?", "yanit": "Hayır. 2004 yönetmeliği 18.07.2009’da yürürlükten kalktı; haklar bugün yedi düzenlemeden derleniyor.", "dayanak": "5809 Md.37/3; FTM Yön.; KEGM Yön.", "kurum": "Ulaştırma ve Altyapı Bak.", "taslak": "1", "kume": "Temel çerçeve", "durum": "ayni", "bulgu": "Yeni bir yönetmelik veya taslak bulunmadı. “CEPT/IARU tek yönetmelik ister” ifadesi kaldırıldı: böyle bir metin saptanmadı; düzenlemenin biçimi ulusal idareye bırakılmıştır.", "oy": [3, 1, 8, 39, 3], "kat": 49, "tercih": "D Mevzuat Değişikliği"},
+    {"kod": "GA-BAND-1", "ad": "Sınıf × bant tablosu", "soru": "Hangi belge sınıfı hangi bantta, kaç watt ile çalışabilir?", "yanit": "FTM Teknik Ölçütler Tablo 25’te yazıyor. KEGM Yönetmeliği hâlâ mülga bir yönetmeliğin tablosuna yönlendiriyor.", "dayanak": "FTM Teknik Ölçütler Md.22, Tablo 25; FTM Yön. Md.8; KEGM Yön. Md.18", "kurum": "BTK + KEGM", "taslak": "3", "kume": "Temel çerçeve", "durum": "dayanak", "bulgu": "“Atıf zinciri kırık” ifadesi daraltıldı: FTM Yönetmeliği Md.8, mülga yönetmeliğe yapılan atıfları kendisine yapılmış sayar. Hukuki boşluk yok; metin güncel değil ve okuru doğru tabloya götürmüyor.", "oy": [2, 2, 23, 25, 3], "kat": 45, "tercih": "D CEPT T/R 61-01 Uyum / C KEGM Resmi Tablo Talebi — yakın"},
+    {"kod": "GA-3", "ad": "CEPT belgeleri", "soru": "B veya C sınıfıyla yurt dışında çalışabilir miyim?", "yanit": "CEPT T/R 61-01 listesinde Türkiye için yalnız A sınıfı var. Oylamada mevcut durumun korunması tercih edildi.", "dayanak": "CEPT T/R 61-01 Ek 2; T/R 61-02 Ek 2", "kurum": "—", "taslak": "Ek", "kume": "Yurt dışı", "durum": "dayanak", "bulgu": "T/R 61-01’in A, T/R 61-02’nin B göstermesinin nedeni bulundu: T/R 61-01 satırı Eylül 2003 denkliğine dayanıyor ve HF için mors şartını anıyor (Ek 2, not 11 ve 12).", "oy": [35, 1, 4, 4, 1], "kat": 45, "tercih": "A Mevcut Durumu Koru"},
+    {"kod": "GA-4", "ad": "Gümrük", "soru": "Telsizimi geçici olarak yurt dışına nasıl çıkarırım?", "yanit": "Gümrük Yönetmeliği Ek-71 beyannamesiyle: üç nüsha, en geç üç yıl içinde geri getirme.", "dayanak": "Gümrük Yön. Ek-71", "kurum": "Ticaret Bak. (Gümrükler GM)", "taslak": "4", "kume": "Yurt dışı", "durum": "dayanak", "bulgu": "CEPT dayanağı kaldırıldı: T/R 61-01 giriş (i), Tavsiyenin cihaz ithalat ve ihracatıyla ilgisi olmadığını yazar. Talep ulusal gümrük mevzuatına dayandırıldı.", "oy": [4, 1, 8, 32, 4], "kat": 43, "tercih": "D Mevzuat/Prosedür Düzenlemesi"},
+    {"kod": "GA-RX", "ad": "Dinleme (RX)", "soru": "Amatör bantlar dışını dinlemek serbest mi?", "yanit": "Yalnız alıcı cihaz ruhsattan muaf; ama 5809 Md.51/2 başkalarının haberleşmesini rızasız dinlemeyi yasaklıyor.", "dayanak": "5809 Md.51/2; FTM Teknik Ölçütler Md.24; TCK Md.132-133", "kurum": "BTK", "taslak": "2", "kume": "Dinleme", "durum": "dayanak", "bulgu": "Kurum yazısı yürürlükteki yasağı ve Md.24 muafiyetini açıkça anacak biçimde düzeltildi. Talep bir kanun maddesine dokunduğundan yalnız alt düzenlemeyle karşılanması güçtür.", "oy": [7, 2, 4, 33, 4], "kat": 47, "tercih": "D Mevzuat Değişikliği"},
+    {"kod": "GA-RX/Kanal", "ad": "Kanal hafızası", "soru": "Hafızada askerî frekans kaydı sorun olur mu?", "yanit": "Kaydın kendisi için açık bir hüküm yok; soruşturmada gösterge sayılabileceği ileri sürülüyor.", "dayanak": "5809 Md.51/2; CMK Md.134", "kurum": "—", "taslak": "Ek", "kume": "Dinleme", "durum": "dayanak", "bulgu": "Kaynağı gösterilemeyen üç ifade (2016 sonrası davalar, “iyi niyet karinesi”, anlık taramanın risksiz olduğu) iddia veya yorum olarak işaretlendi.", "oy": [21, 5, 6, 15, 5], "kat": 45, "tercih": "A Kişisel Sorumluluk"},
+    {"kod": "GA-DIG", "ad": "Dijital modlar", "soru": "FT8, Winlink, DMR gibi modlar serbest mi?", "yanit": "Yasaklayan bir hüküm yok; açık protokoller “kriptolu” sayılmıyor. Hangi emisyon sınıfına girdikleri açıklanmamış.", "dayanak": "FTM Teknik Ölçütler Md.22 §13, Tablo 26-1; ITU RR 25.2A", "kurum": "BTK", "taslak": "2", "kume": "Teknik kapsam", "durum": "dayanak", "bulgu": "IARU HF band planının FT8, JS8Call, WSPR ve Winlink’i adıyla andığı ifadesi düzeltildi: plan mod adı vermez, bant genişliğine göre ayırır. Talep değişmedi.", "oy": [9, 2, 8, 27, 3], "kat": 44, "tercih": "D FTM'ye Açık Protokol Listesi"},
+    {"kod": "GA-BAND-2", "ad": "4 m bandı", "soru": "70 MHz Türkiye’de amatöre açık mı?", "yanit": "Hayır. Milli Frekans Planı’nda tahsis yok; CEPT tablosu (ECA9) ülkelere bu imkânı tanıyor.", "dayanak": "MFP 2023; ERC Report 25, ECA9", "kurum": "BTK", "taslak": "2", "kume": "Teknik kapsam", "durum": "ayni", "bulgu": "Milli Frekans Planı değişmedi (2023 baskısı). Komşu ülke bilgileri yeniden doğrulanmadı ve öyle işaretlendi.", "oy": [3, 6, 17, 28, 1], "kat": 44, "tercih": "D ERC/REC 25-10 Çerçevesinde Müzakere"},
+    {"kod": "GA-BAND-3", "ad": "Mikrodalga", "soru": "5,7 / 10 / 24 GHz bantlarının tamamı kullanılabilir mi?", "yanit": "Hayır. Plan geniş aralık ayırıyor, teknik şartlar yalnız bir bölümü için yazılmış. 2,4 GHz’de ulusal tahsis yok.", "dayanak": "MFP 2023; TAD08-01-06; FTM Tablo 25", "kurum": "BTK", "taslak": "2", "kume": "Teknik kapsam", "durum": "ayni", "bulgu": "MFP, TAD ve FTM dosyaları arşivdekilerle birebir aynı; tespit geçerli.", "oy": [8, 2, 5, 31, 2], "kat": 41, "tercih": "D Öncelikli 2,4 GHz TAD"},
+    {"kod": "GA-AREDN", "ad": "Mesh ağ", "soru": "AREDN ağı kurulabilir mi?", "yanit": "5,8 GHz’in 5650-5670 ve 5820-5850 MHz bölümleri açık; geniş bantlı sayısal emisyon listede yok.", "dayanak": "TAD08-01-06; FTM Tablo 25; MFP 2023", "kurum": "BTK + KEGM", "taslak": "3", "kume": "Teknik kapsam", "durum": "ayni", "bulgu": "Tahsis aralığı MFP’ye göre düzeltildi (5650-5850 MHz ikincil; önceki metin 5830-5850 diyordu). Talep değişmedi.", "oy": [13, 4, 24, 6, 2], "kat": 41, "tercih": "C TAD Parametre Talebi"},
+    {"kod": "GA-LORA", "ad": "LoRa / Meshtastic", "soru": "LoRa cihazımı hangi frekansta kullanabilirim?", "yanit": "868 MHz’de 25 mW ile lisanssız. 433.775 MHz Türkiye’de amatöre açık bölütlerin dışında: orada amatör belge ek güç sağlamaz.", "dayanak": "FTM Teknik Ölçütler Tablo 1 (sıra 15a, 18-21, 24a-b), Tablo 25", "kurum": "BTK", "taslak": "2", "kume": "Teknik kapsam", "durum": "yanit", "bulgu": "Yanıt değişti. SRD bandıyla kesişen tek amatör bölüt 433.400-433.575 MHz’tir. 915 MHz için “tabloda yok” ifadesi düzeltildi: 917 MHz çevresinde iki dar, koşullu muafiyet var; ABD ön ayarı bunların dışında.", "oy": [8, 2, 5, 28, 3], "kat": 43, "tercih": "D LoRa-APRS TX Muafiyeti"},
+    {"kod": "GA-NODE", "ad": "İnternet köprüsü", "soru": "EchoLink düğümü veya WebSDR yayın sayılır mı?", "yanit": "FTM Md.22 §12 internet-telsiz arayüzünü sayıyor; RTÜK açısından yazılı bir görüş yok.", "dayanak": "FTM Teknik Ölçütler Md.22 §12; 6112 Md.3/1-ff", "kurum": "BTK + RTÜK", "taslak": "6", "kume": "İstasyon ve röle", "durum": "ayni", "bulgu": "Hükümler değişmedi. IARU El Kitabı v11.01 internet geçitleri için kanal öneriyor; dayanak buna göre yenilendi.", "oy": [4, 7, 3, 30, 6], "kat": 45, "tercih": "D FTM'ye Düzenleme"},
+    {"kod": "GA-CROSS", "ad": "Röle, cross-band", "soru": "Bireysel olarak röle kurabilir miyim?", "yanit": "Hayır. Röle dernekçe kurulur, 431.550-431.825 MHz dernek röleleri içindir; geçici cross-band tanımsız.", "dayanak": "FTM Md.22 §12, Tablo 25; Telsiz İşlemleri Yön. Md.5/2, 6/3", "kurum": "BTK + KEGM", "taslak": "3", "kume": "İstasyon ve röle", "durum": "dayanak", "bulgu": "“IARU bireysel röleyi mümkün sayar” ifadesi kaldırıldı: El Kitabı koordinasyon ister, işletici şartı koymaz. BTK’nın 17 Kasım 2026 tarihli sayfası dernek rölesinin izne tabi olduğunu açıklıyor.", "oy": [10, 4, 11, 25, 3], "kat": 45, "tercih": "D FTM Değişikliği"},
+    {"kod": "GA-ENFORC", "ad": "Kasıtlı girişim", "soru": "Röle mandalcılığını kime şikâyet ederim?", "yanit": "BTK’ya. Denetim ve yaptırım yetkisi var; amatöre özgü bir başvuru usulü yazılı değil.", "dayanak": "5809 Md.40, 59, 60, 63", "kurum": "BTK + KEGM", "taslak": "3", "kume": "İstasyon ve röle", "durum": "ayni", "bulgu": "Kanun maddeleri değişmedi. Konuyla ilgisi olmayan bir CEPT atfı (GSM-R demiryolu kararı) kaldırıldı.", "oy": [4, 6, 3, 34, 3], "kat": 45, "tercih": "D Mevzuat Düzenlemesi"},
+    {"kod": "GA-6", "ad": "Çatı anteni", "soru": "Apartmana anten kurmak için izin gerekir mi?", "yanit": "Evet. Ortak yerde tesis için bütün kat maliklerinin beşte dördünün yazılı rızası gerekir.", "dayanak": "634 KMK Md.19/2", "kurum": "ÇŞİB / BTK-KEGM", "taslak": "7", "kume": "Kurulum ve arazi", "durum": "dayanak", "bulgu": "“Nitelikli çoğunluk” yerine kanundaki oran yazıldı (beşte dört, yazılı). IARU’nun anten kurulumunu desteklediği ifadesi dayanaksız çıktı ve kaldırıldı.", "oy": [3, 4, 9, 37, 1], "kat": 46, "tercih": "D Mevzuat Değişikliği"},
+    {"kod": "GA-ARAC", "ad": "Araçta kullanım", "soru": "Sürüş sırasında telsiz kullanabilir miyim?", "yanit": "Elinize alarak hayır. Yönetmelik, cihazın “ele alınmadan” kullanılmasını yasağın dışında tutuyor.", "dayanak": "2918 KTK Md.32, 72, 73; Karayolları Trafik Yön. Md.144-145", "kurum": "BTK", "taslak": "2", "kume": "Kurulum ve arazi", "durum": "yanit", "bulgu": "Yanıt değişti. Önceki metin eller serbest için istisna olmadığını yazıyordu; istisna kanunda değil, Yönetmelik Md.145/2’dedir (RG 28240, 21.03.2012).", "oy": [6, 2, 11, 30, 5], "kat": 46, "tercih": "D KTK/FTM Net Düzenleme"},
+    {"kod": "GA-POTA", "ad": "Park ve kıyı", "soru": "Parkta istasyon kurmak için kimden izin alınır?", "yanit": "Alanı yöneten kurumdan. Telsiz muafiyeti arazi izni yerine geçmez.", "dayanak": "2873; 6831 Md.17; 5393; 3621", "kurum": "Tarım ve Orman Bak.", "taslak": "8", "kume": "Kurulum ve arazi", "durum": "ayni", "bulgu": "Yeni bir düzenleme saptanmadı; milli park ve orman bölümündeki işaretli iddialar açık kalıyor.", "oy": [3, 5, 19, 24, 4], "kat": 43, "tercih": "D BTK Tebliğ Talebi"},
+    {"kod": "GA-CIHAZ", "ad": "Cihaz ve satış", "soru": "Belgesiz kişiye verici telsiz satılabilir mi?", "yanit": "Satışta belge sorulmasını zorunlu kılan bir hüküm bulunmadı; cihazın uygunluk beyanı ve CE işareti gerekir.", "dayanak": "Telsiz Ekipmanları Yön. (2014/53/AB, RG 31295); Telsiz İşlemleri Yön. Md.13", "kurum": "BTK + Ticaret Bak.", "taslak": "11", "kume": "Cihaz ve piyasa", "durum": "dayanak", "bulgu": "Eski “TTTE Yönetmeliği” adı düzeltildi: 5 Kasım 2020’den beri Telsiz Ekipmanları Yönetmeliği yürürlükte. Devir için ruhsatlı cihazlarda bir usul olduğu, muaf amatör cihazlarda olmadığı eklendi.", "oy": [8, 2, 6, 30, 3], "kat": 45, "tercih": "D Mevzuat/Prosedür"},
+    {"kod": "GA-POC", "ad": "POC cihazları", "soru": "Hücresel bas-konuş cihazı amatör telsiz midir?", "yanit": "Hayır. Amatör frekans kullanmaz; amatör servis tanımına girmez.", "dayanak": "ITU RR 1.56; 6502 sayılı Kanun", "kurum": "Ticaret Bak.", "taslak": "5", "kume": "Cihaz ve piyasa", "durum": "ayni", "bulgu": "Dayanaklar değişmedi.", "oy": [7, 9, 27, 4, 2], "kat": 45, "tercih": "C BTK Sektör Uyarısı"},
+    {"kod": "GA-SK", "ad": "Silent Key", "soru": "Vefat eden amatörün çağrı işareti ne olur?", "yanit": "Belge süresi içinde, aynı bölgede ve eşdeğer belgeli varise verilebilir. Süre sonrası açık değil.", "dayanak": "KEGM Yön. Md.7/1-2", "kurum": "KEGM", "taslak": "9", "kume": "Belge ve çağrı işareti", "durum": "ayni", "bulgu": "KEGM Yönetmeliği 2011’den beri değişmemiş; Md.7 aynı.", "oy": [22, 1, 2, 21, 1], "kat": 45, "tercih": "A Mevcut Durumu Koru / D Mevzuat Düzenlemesi — yakın"},
+    {"kod": "GA-CALL", "ad": "Bölge değişimi", "soru": "Başka bölgeye taşınınca çağrı işaretim değişir mi?", "yanit": "Üç ay içinde başvuru gerekir; işaret “/bölge” eklenerek korunabilir.", "dayanak": "KEGM Yön.", "kurum": "KEGM", "taslak": "9", "kume": "Belge ve çağrı işareti", "durum": "ayni", "bulgu": "KEGM Yönetmeliği değişmemiş; tespit geçerli.", "oy": [11, 1, 3, 32, 3], "kat": 46, "tercih": "D Mevzuat Değişikliği"},
+    {"kod": "GA-EMCOMM", "ad": "Afet haberleşmesi", "soru": "Amatörlerin afetteki görevi yazılı mı?", "yanit": "Yardım edebilecekleri yazılı; somut görev tanımı kamuya açık değil.", "dayanak": "FTM Md.22 §3-4; KEGM Yön. Md.4/1-a; TAMP", "kurum": "AFAD + Ulaştırma Bak.", "taslak": "10", "kume": "Afet", "durum": "ayni", "bulgu": "Yeni, kamuya açık bir protokol veya plan metni bulunmadı.", "oy": [5, 1, 11, 30, 7], "kat": 45, "tercih": "D Kapsam ve Tanım Talebi"},
+    {"kod": "GA-REMOTE", "ad": "Uzaktan işletim", "soru": "Kendi istasyonumu internet üzerinden çalıştırabilir miyim?", "yanit": "Açık bir izin veya yasak yok; bu nedenle yazılı görüş isteniyor. Oylanmamış öneridir.", "dayanak": "FTM Md.22 §10-13; KEGM Yön. Md.23", "kurum": "BTK + KEGM", "taslak": "Ö1", "kume": "İstasyon ve röle", "durum": "dayanak", "bulgu": "KEGM Yön. Md.23’ün değişmediği teyit edildi. IARU El Kitabı §2.16: uzaktan işletim idarece uygun görülmeli, istasyonun bulunduğu ülkenin çağrı işareti kullanılmalı; T/R 61-01 uzaktan işletimi kapsamaz."},
+    {"kod": "23 cm", "ad": "1240-1300 MHz", "soru": "Galileo için getirilen CEPT sınırları Türkiye’de uygulanıyor mu?", "yanit": "Bilinmiyor. FTM Tablo 25 bu bandı 75 W / 400 W ile açıyor; CEPT Kararı 1258-1300 MHz’e çok daha düşük sınırlar koyuyor.", "dayanak": "ECC/DEC/(25)01; FTM Tablo 25", "kurum": "—", "taslak": "—", "kume": "Teknik kapsam", "durum": "yeni", "bulgu": "Yeni gözlem; oylanmadı ve bir talebe dönüştürülmedi. Karar 27 Haziran 2025 tarihli, tercih edilen uygulama tarihi 27 Aralık 2025."}];
+  const DURUM = {ayni:'Sonuç aynı', dayanak:'Dayanak düzeltildi', yanit:'Yanıt değişti', yeni:'Yeni gözlem'};
+  const IM = {ayni:'=', dayanak:'§', yanit:'↻', yeni:'+'};
+  const $ = i => document.getElementById(i);
+  const rozet = d => `<span class="im ${d}">${IM[d]} ${DURUM[d]}</span>`;
+  const oylu = KONU.filter(k => k.oy);
+  const adet = d => oylu.filter(k => k.durum === d).length;
+  $('ozetDurum').innerHTML = `Oylanan 22 konunun ${adet('ayni')}’inde sonuç aynı kaldı, ${adet('dayanak')}’unda dayanak veya gerekçe düzeltildi, ${adet('yanit')}’sinde kısa yanıt değişti. Oylanan talepler değişmedi.`;
+
+  // Konular
+  const kumeler = [...new Set(KONU.map(k => k.kume))];
+  $('kume').innerHTML = '<option value="">Tümü</option>' + kumeler.map(k => `<option>${k}</option>`).join('');
+  $('durum').innerHTML = '<option value="">Tümü</option>' + Object.entries(DURUM).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+  const kucuk = s => s.toLocaleLowerCase('tr');
+  const kart = k => {
+    const oy = k.oy ? `${k.tercih.replace(/^([A-E]) /, '$1 — ')}` : 'Oylanmadı';
+    return `<article class="kart" id="${k.kod.replace('/', '-').replace(' ', '')}"><div class="ust"><span><span class="kod">${k.kod}</span> · ${k.ad}</span>${rozet(k.durum)}</div>
+      <h3>${k.soru}</h3><p>${k.yanit}</p>
+      <details><summary>Yeniden değerlendirme</summary>${k.bulgu}</details>
+      <dl><dt>Dayanak</dt><dd>${k.dayanak}</dd><dt>Oylama</dt><dd>${oy}</dd><dt>Tablo B</dt><dd>${k.taslak === 'Ek' ? 'Ek (kuruma iletilmiyor)' : k.taslak === '—' ? 'Talep yok' : (k.taslak[0] === 'Ö' ? 'Öneri ' : 'Taslak ') + k.taslak + ' · ' + k.kurum}</dd></dl></article>`;
+  };
+  const ciz = () => {
+    const q = kucuk($('ara').value.trim()), a = $('kume').value, d = $('durum').value;
+    const L = KONU.filter(k => (!a || k.kume === a) && (!d || k.durum === d) && (!q || kucuk(Object.values(k).join(' ')).includes(q)));
+    $('kartlar').innerHTML = L.map(kart).join('');
+    $('say').textContent = L.length ? `${L.length} konu gösteriliyor` : 'Eşleşen konu yok. Aramayı kısaltın veya süzgeçleri “Tümü” yapın.';
+  };
+  ['ara', 'kume', 'durum'].forEach(i => $(i).addEventListener('input', ciz)); ciz();
+
+  // Soru × kaynak: '!' ilk bakılacak yer
+  const KAY = ['5809 sayılı Kanun', 'Telsiz İşlemleri Yön.', 'FTM Teknik Ölçütler', 'TAD (BTK, 2018)', 'Milli Frekans Planı', 'KEGM Sınav ve Belge Yön.', 'Diğer'];
+  const SORU = [
+    ['Telsizim için ruhsat gerekir mi?', '!Md.37/3', 'Md.2/4', 'Md.22', '', '', '', 'Spektrum Yön. Md.7-8; FTM Yön. Md.1-2'],
+    ['Belgeyi nasıl alırım?', '', '', 'Md.22 §2', '', '', '!Sınav ve sınıflar', ''],
+    ['Hangi bant, kaç watt?', '', '', '!Md.22, Tablo 25', 'TAD08-01 dizisi', 'Bant tahsisi', 'Md.18 (eski atıf)', 'FTM Yön. Md.8'],
+    ['Hangi mod, hangi emisyon?', 'Md.39', '', '!§13, Tablo 26-1', 'Emisyon listesi', '', '', 'ITU RR 25.2A'],
+    ['Ne dinleyebilirim?', '!Md.51/2', '', 'Md.24 (cihaz)', '', '', '', 'TCK Md.132-133'],
+    ['Röle kurabilir miyim?', '', 'Md.5/2, 6/3', '!§12, Tablo 25', 'Röle uygulaması', '', 'Md.6/2-ç', ''],
+    ['İnternet geçidi açabilir miyim?', '', '', '!§12', '', '', '', '6112 Md.3/1-ff'],
+    ['Araçta kullanabilir miyim?', '', '', 'Md.22', '', '', '', '!KTK Md.73; Trafik Yön. Md.145'],
+    ['Çatıya anten kurabilir miyim?', '', '', '§5-6', '', '', '', '!KMK Md.19/2'],
+    ['Çağrı işaretim ne olur?', '', '', '', '', '', '!Md.6-7', ''],
+    ['Afette ne yapabilirim?', '', '', '!§3-4', '', '', 'Md.4/1-a', 'TAMP'],
+    ['Aldığım cihaz uygun mu?', 'Md.37/3', 'Md.2/4', '', '', '', '', '!Telsiz Ekipmanları Yön.'],
+    ['Cihazı yurt dışına götürebilir miyim?', '', '', '', '', '', '', '!Gümrük Yön. Ek-71']
+  ];
+  $('soruKutu').innerHTML = `<table class="soruT"><thead><tr><th>Soru</th>${KAY.map(k => `<th style="text-align:center">${k}</th>`).join('')}</tr></thead><tbody>` +
+    SORU.map(([s, ...h]) => `<tr><th scope="row">${s}</th>${h.map(x => !x ? '<td></td>' : x[0] === '!' ? `<td class="a">${x.slice(1)}</td>` : `<td class="y">${x}</td>`).join('')}</tr>`).join('') + '</tbody></table>' +
+    '<div class="olcek"><span><i style="background:#2a64a5"></i>İlk bakılacak yer</span><span><i style="background:#dbe9f8"></i>Tamamlayan hüküm</span><span>§: FTM Teknik Ölçütler Md.22’nin fıkrası</span></div>';
+
+  // Sınıf × bant: 't' tam, 's' sınırlı, '' yok
+  const SINIF = [
+    ['135,7-137,8 kHz', 't1 W e.i.r.p.', '', ''], ['472-479 kHz', 't5 W e.i.r.p.', '', ''],
+    ['1,8 ve 3,5 MHz', 't100 W · 400 W PEP', '', ''], ['5351,5-5366,5 kHz', 't15 W e.i.r.p.', '', ''],
+    ['7000-7200 kHz', 't100 W · 400 W PEP', 's5 W, kendi yapımı cihaz, 7000-7100 kHz', ''],
+    ['10,1-10,15 MHz', 't75 W · 100 W PEP', '', ''], ['14, 18, 21 ve 24 MHz', 't75 W · 400 W PEP', '', ''],
+    ['28-29,7 MHz', 't75 W · 400 W PEP', 's5 W, kendi yapımı cihaz', ''],
+    ['50-52 MHz', 't100 W', 't100 W', ''],
+    ['144-146 MHz', 't75 W · 400 W PEP', 't75 W · 400 W PEP', 's5 W'],
+    ['430-440 MHz içinde altı bölüt', 't75 W · 400 W PEP', 't75 W · 400 W PEP', 's5 W'],
+    ['1240 MHz ve üstü (sekiz bant)', 't75 W · 400 W PEP', 't75 W · 400 W PEP', '']
+  ];
+  $('sinifKutu').innerHTML = '<table class="sinifT"><thead><tr><th>Bant</th><th style="text-align:center">A sınıfı</th><th style="text-align:center">B sınıfı</th><th style="text-align:center">C sınıfı</th></tr></thead><tbody>' +
+    SINIF.map(([b, ...h]) => `<tr><th scope="row">${b}</th>${h.map(x => x ? `<td class="${x[0]}">${x.slice(1)}</td>` : '<td class="o">kapalı</td>').join('')}</tr>`).join('') + '</tbody></table>' +
+    '<div class="olcek"><span><i style="background:#2a64a5"></i>Sınıfın olağan yetkisi</span><span><i style="background:#dbe9f8"></i>Sınırlı yetki</span><span>kapalı: kendi istasyonunda kullanılamaz</span></div>';
+
+  // SVG yardımcıları
+  const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" font-size="13" fill="#1f2933" ${o}>${s}</text>`;
+  const B = (x, y, w, h, f, o = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${f}" ${o}/>`;
+  const orta = 'text-anchor="middle"', soluk = 'fill="#5b6673"';
+
+  { // 433 MHz
+    const X = f => 20 + (f - 433.0) / 1.85 * 860;
+    let s = '';
+    for (let f = 433; f <= 434.81; f += .2) s += `<line x1="${X(f)}" x2="${X(f)}" y1="34" y2="146" stroke="#e2e8f0"/>` + T(X(f), 164, f.toFixed(1).replace('.', ','), orta + ' ' + soluk + ' style="font-size:12px"');
+    s += B(X(433.05), 96, X(434.79) - X(433.05), 34, '#dbe9f8') + T(X(434.3), 118, 'SRD: 10 mW, görev çevrimi en çok %10, lisanssız', orta);
+    s += B(X(433.4), 48, X(433.575) - X(433.4), 34, '#2a64a5') + T(X(433.4) - 8, 62, 'Amatör bölüt', 'text-anchor="end" font-weight="600"') + T(X(433.4) - 8, 78, '433,400-433,575', 'text-anchor="end"');
+    s += `<line x1="${X(433.775)}" x2="${X(433.775)}" y1="34" y2="140" stroke="#b45309" stroke-width="2" stroke-dasharray="5 3"/>` + T(X(433.775) + 8, 50, '433,775 LoRa-APRS', 'font-weight="600"') + T(X(433.775) + 8, 67, 'yalnız SRD sınırlarıyla');
+    $('s433').innerHTML = s;
+  }
+  { // 23 cm — frekans ölçeği doğrusal değil: dar bölütler okunabilsin diye eşit genişlik
+    const P = [['1240-1258', 'Karar kapsamı dışında', 'Tablo 25 geçerli', '#eef2f6', '#1f2933'], ['1258-1296', 'en çok −17 dBW e.i.r.p.', '0,02 W', '#fbe3c0', '#1f2933'],
+               ['1296-1298', 'en çok 17 dBW verici gücü', '50 W', '#8fb8e0', '#1f2933'], ['1298-1300', 'en çok 22 dBW verici gücü', '158 W', '#2a64a5', '#fff']];
+    $('s23').innerHTML = P.map(([f, a, w, r, y], i) => { const x = 10 + i * 220;
+      return T(x + 107, 24, f + ' MHz', orta + ' font-weight="600"') + B(x, 36, 214, 74, r) + `<text x="${x + 107}" y="68" text-anchor="middle" font-size="19" font-weight="700" fill="${y}">${w}</text>` + `<text x="${x + 107}" y="92" text-anchor="middle" font-size="13" fill="${y}">${a}</text>`; }).join('') +
+      B(10, 134, 874, 28, '#fff', 'stroke="#8d99a6"') + T(447, 153, 'Yürürlükteki FTM Tablo 25: bandın tamamında 75 W, 400 W p.e.p. (A ve B sınıfı)', orta) +
+      T(10, 186, 'Kutular eşit genişlikte çizilmiştir; bölütlerin gerçek genişlikleri farklıdır.', soluk + ' style="font-size:12px"');
+  }
+  { // Zaman çizelgesi
+    const Z = [['Amatör Telsizcilik Yönetmeliği', 2004.21, 2009.55, 'RG 25406', '18.03.2004 – 18.07.2009'],
+      ['5809 Elektronik Haberleşme Kanunu', 2008.86, 0, 'RG 27050', '10.11.2008 –'], ['Spektrum Yönetimi Yönetmeliği', 2009.5, 0, 'RG 27276', '02.07.2009 –'],
+      ['Telsiz İşlemleri Yönetmeliği', 2009.54, 0, 'RG 27291', '17.07.2009 –'], ['Özel Telsiz Sistemleri Yönetmeliği', 2009.55, 2018.9, 'RG 27292', '18.07.2009 – 27.11.2018'],
+      ['KEGM Sınav ve Belgelendirme Yön.', 2010.09, 0, 'RG 27482', '03.02.2010 –'], ['FTM Yönetmeliği', 2018.9, 0, 'RG 30608', '27.11.2018 –'],
+      ['TAD (BTK)', 2018.99, 0, 'v1.0', '28.12.2018 –'], ['Telsiz Ekipmanları Yönetmeliği', 2020.84, 0, 'RG 31295', '05.11.2020 –'],
+      ['FTM Teknik Ölçütler', 2022.73, 0, '2022/İK-SYD/245', '23.09.2022 –']];
+    const X = y => 262 + (y - 2004) / 23 * 620, son = 2027, h = 31;
+    let s = '';
+    for (let y = 2004; y <= 2026; y += 2) s += `<line x1="${X(y)}" x2="${X(y)}" y1="26" y2="${40 + Z.length * h}" stroke="#e2e8f0"/>` + T(X(y), 18, y, orta + ' ' + soluk + ' style="font-size:12px"');
+    Z.forEach(([ad, b, e, rg, t], i) => { const y = 38 + i * h, mul = !!e, w = X(e || son) - X(b);
+      s += T(252, y + 15, ad, 'text-anchor="end"' + (i ? '' : ' font-weight="600"')) + B(X(b), y, w, 21, mul ? '#c9d1da' : '#2a64a5');
+      s += mul ? T(X(e) + 7, y + 15, 'mülga, ' + t.slice(-10), soluk + ' style="font-size:12px"') : `<text x="${X(b) + 8}" y="${y + 15}" font-size="12" fill="#fff">${w > 120 ? t.slice(0, 10) : ''}</text>`; });
+    s += T(X(2009.55) + 120, 53, '— o tarihten beri amatöre özgü bir yönetmelik yok', 'font-weight="600" style="font-size:12px"');
+    s += B(262, 366, 26, 13, '#2a64a5') + T(294, 377, 'yürürlükte', soluk) + B(384, 366, 26, 13, '#c9d1da') + T(416, 377, 'yürürlükten kalktı', soluk);
+    $('sZaman').innerHTML = s;
+    $('zamanT').innerHTML = '<thead><tr><th>Düzenleme</th><th>Resmî Gazete / karar</th><th>Yürürlük</th></tr></thead><tbody>' + Z.map(z => `<tr><td>${z[0]}</td><td>${z[3]}</td><td>${z[4].replace(/–$/, '– (yürürlükte)')}</td></tr>`).join('') + '</tbody>';
+  }
+
+  // Oylama ısı haritası: tek renk, açık→koyu
+  const RENK = ['#eef4fb', '#cfe1f4', '#9fc2e6', '#5f97d0', '#2a64a5', '#17406f'], ESIK = [5, 15, 30, 50, 70, 101];
+  const yuzde = (v, n) => Math.round(v / n * 100), bas = p => ESIK.findIndex(e => p < e);
+  const HARF = 'ABCDE';
+  $('isiKutu').innerHTML = `<table class="isi"><thead><tr><th>Konu</th>${['A<br>mevcut durum', 'B<br>topluluk işi', 'C<br>yazılı görüş', 'D<br>düzenleme', 'E<br>diğer görüş'].map(x => `<th style="text-align:center">${x}</th>`).join('')}<th style="text-align:right">Katılım</th></tr></thead><tbody>` +
+    oylu.slice().sort((a, b) => Math.max(...b.oy) / b.kat - Math.max(...a.oy) / a.kat).map(k => { const mx = Math.max(...k.oy);
+      return `<tr><th scope="row">${k.ad} <small>${k.kod}</small></th>${k.oy.map((v, i) => { const p = yuzde(v, k.kat), b = bas(p);
+        return `<td class="h${v === mx ? ' kazanan' : ''}" tabindex="0" style="background:${RENK[b]};color:${b > 3 ? '#fff' : '#1f2933'}" data-i="${k.kod} · ${HARF[i]}: ${v} oy (${k.kat} pusulada %${p})">${v === mx ? `<b>${v}</b>` : v}</td>`; }).join('')}<td class="n">${k.kat}</td></tr>`; }).join('') + '</tbody></table>';
+  $('olcek').innerHTML = 'Pusulaların payı: ' + RENK.map((r, i) => `<span><i style="background:${r}"></i>${i ? '%' + ESIK[i - 1] + (i < 5 ? '-' + (ESIK[i] - 1) : ' ve üstü') : '%5’ten az'}</span>`).join('') +
+    '<span>Seçenek adları kısaltılmıştır; GA-POC, GA-AREDN gibi maddelerde C ve D’nin tam metni farklıdır.</span>';
+  const ip = $('ipucu');
+  const goster = h => { if (!h) { ip.hidden = true; return; } ip.textContent = h.dataset.i; ip.hidden = false; const r = h.getBoundingClientRect();
+    ip.style.left = Math.max(8, Math.min(innerWidth - ip.offsetWidth - 8, r.left + r.width / 2 - ip.offsetWidth / 2)) + 'px';
+    ip.style.top = (r.top > 60 ? r.top - ip.offsetHeight - 6 : r.bottom + 6) + 'px'; };
+  const hucre = e => goster(e.target.closest?.('td.h'));
+  ['mouseover', 'focusin', 'click'].forEach(o => $('isiKutu').addEventListener(o, hucre));
+  ['mouseleave', 'focusout'].forEach(o => $('isiKutu').addEventListener(o, () => goster(null)));
+  addEventListener('scroll', () => goster(null), {passive: true});
+}
+</script>
+</body>
+</html>

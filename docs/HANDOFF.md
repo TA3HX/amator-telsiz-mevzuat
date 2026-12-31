@@ -1,21 +1,50 @@
 # Devir Notu
 
-Son güncelleme: 17 Aralık 2026
+Son güncelleme: 31 Aralık 2026
 
 ## Nerede kalındı
 
-**18 Aralık 2026 — Kanal Planı v1.1 (proje 1.15), commit bekliyor.**
-- Kullanıcı "ızgara dışı ne demek" diye sordu.
+**31 Aralık 2026 — Sürüm 1.16: kaynak denetimi, 22 konunun yeniden değerlendirilmesi, Konu Haritası.**
+Güncel dosyalar: Analiz v1.7, Envanter v1.7, Tablo B v1.8, Kanal Planı v1.2, `Konu_Haritasi_v1.0.html`,
+`Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md`. Ayrıntılı liste CHANGELOG 1.16'da.
+
+Kaynak denetiminin sonuçları (birincil metinden, 31.12.2026):
+- **Yeni:** ECC/DEC/(25)01 (1258-1300 MHz güç sınırları) ve IARU R1 VHF El Kitabı v11.01. Kararın Türkiye'de uygulandığına
+  ilişkin belge bulunamadı; Analiz'de oylanmamış bir **gözlem** olarak duruyor, talebe dönüştürülmedi.
+- **Değişmedi:** FTM Teknik Ölçütler, TAD, MFP, KEGM Yönetmeliği (Md.23 dahil), T/R 61-01 ve 61-02.
+- **Kısa yanıtı değişen iki konu:** GA-ARAC (Karayolları Trafik Yön. Md.145/2) ve GA-LORA (433,775 MHz, Tablo 25
+  bölütlerinin dışında).
+- **En yaygın yanlış atıf 2813'tü.** Kanunun telsize ilişkin hükümleri 2008'de kaldırılmış, adı "Bilgi Teknolojileri ve
+  İletişim Kurumunun Kuruluşuna İlişkin Kanun" olmuştur. Bu Kanuna yeni atıf yapılmamalı.
+
+Kararlar:
+- Oy Pusulası ve Sunum v1.3, oylanan metnin kaydı olarak **değiştirilmez**; yanlışları Düzeltme Notu listeler. Yeni bir yanlış
+  bulunursa notun sürümü artırılır.
+- Oylanan talepler değişmedi. Tek istisna Taslak 4'ün üçüncü talebi: T/R 61-01 gümrük işlemlerini düzenlemediği için rehberde
+  açıklama talebi olarak yeniden yazıldı.
+- Şekil 2'den, oylamada benimsenmeyen CEPT uyumu (GA-3) çıkarıldı.
+
+Tuzaklar:
+- **Makinede Word ve Excel var.** Eski notlardaki "Word yok" bilgisi yanlış. Belgeler PowerShell'den COM ile açılıp PDF'e
+  aktarılarak görsel olarak denetlendi; kopya üzerinde çalışın.
+- Envanter'de satır yükseklikleri sabitti ve uzun metinleri kesiyordu. Metin değişince Excel'in AutoFit değerleri yeniden
+  ölçülmeli.
+- `VHF_UHF_FM_DV_Kanal_Plani` ve `Konu_Haritasi` dosya adları sürüm taşıyor. Sürüm artınca eski adres yeni sürüme
+  yönlendirilmeli, Konu Haritası'ndaki belge bağlantıları da güncellenmeli.
+- Üretim betikleri depoda değil; git'in izlemediği `ara_gorev/surum_1.16/` klasöründe. 22 konunun değerlendirmesi: `veri.py`.
+
+**18 Aralık 2026 — Kanal Planı v1.1 (Sürüm 1.15).**
+- "Izgara dışı" ifadesi açıklamasızdı.
   - Kutulardaki etiket artık nedeni yazıyor.
   - "IARU no" açıklama kutusu eklendi.
 - Taslak .xlsx Sayfa1 düzeninde yan yana kanal tablosu eklendi. Başlıklarda [n] kaynak bağlantıları var.
 - **Tuzak:** v1.0, 2 m'de 145 MHz altını ve 70 cm'de 432–433 MHz'i "ızgara dışı" ya da U-numaralı gösteriyordu.
   - IARU bu aralıklarda FM kanalı numaralandırmıyor.
   - Numara üretmeden önce El Kitabı'ndaki "FM channel numbering" notlarına bak (v10.03 s.65).
-- v1.0 dosyası artık v1.1'e meta-refresh ile yönlendiriyor. 17.12'de paylaşılmış bağlantılar kırılmasın diye.
+- Eski sürüm adresleri güncel sürüme meta-refresh ile yönlendiriyor; paylaşılmış bağlantılar kırılmıyor.
 
-**17 Aralık 2026 — Yeni sayfa: `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` (commit edilmedi).**
-Kaynak, kullanıcının 07.07.2024 tarihli taslağı (Dropbox'ta, `Amatör VHF-UHF FM-DV Band Planı TR 2024 - TA3HRJ.xlsx`).
+**17 Aralık 2026 — Yeni sayfa: `VHF_UHF_FM_DV_Kanal_Plani_v1.0.html` (Sürüm 1.14).**
+Kaynak, 07.07.2024 tarihli taslak band planı (.xlsx; depoda değil).
 Taslağın her satırı BTK TAD08-01-04/05, FTM Tablo 25 ve IARU R1 VHF Handbook v10.03 ile karşılaştırıldı.
 Sayfada her satır için BTK ve IARU uyumu ayrı ayrı etiketli: 23 uyumlu, 6 kısmi, 1 dayanak yok.
 Önemli bulgular:
@@ -27,11 +56,11 @@ Sayfada her satır için BTK ve IARU uyumu ayrı ayrı etiketli: 23 uyumlu, 6 k�
 - Kaynakçada mülga yönetmelik vardı; v9.01 yerine v10.03 kullanıldı; "Tablo-26" aslında Tablo 25.
 
 **Tuzaklar:**
-- `btk.gov.tr/uploads/pages/amator-sistemleri-tad.pdf` 17.12'de 404 verdi. Doğrulama arşivdeki TAD2021 kopyasıyla yapıldı.
+- `btk.gov.tr/uploads/pages/amator-sistemleri-tad.pdf` 17.12'de 404 verdi. TAD'ın güncel adresi `btk.gov.tr/telsiz-arayuz-ozellikleri` sayfasında; 31.12'de o belgeyle yeniden karşılaştırıldı.
 - IARU Handbook'un pdftotext çıktısında sütunlar karışıyor. Kanal/bölüt eşlemesi `VHF-Bandplan.pdf` ve `UHF-Bandplan.pdf` (2020) ile çapraz okundu.
 
 **Açık:**
-- Ana sayfa bağlantısını `aprs-agent` oturumu ekledi (index.html, "Belgeler" listesi, `.web` etiketi). Sürüm 1.14, CHANGELOG ve README bu oturumda işlendi. **Aile teması uygulanmadı:** `_shared/aprsagent-site-standardi/README.md` mevzuat sitesini tarafsızlık gereği bilerek "aile dışı" sayıyor; temanın uygulanıp uygulanmayacağı kullanıcının kararı.
+- **Aile teması uygulanmadı:** `_shared/aprsagent-site-standardi/README.md` mevzuat sitesini tarafsızlık gereği bilerek "aile dışı" sayıyor; **Karar (25.12.2026):** aile teması uygulanmayacak, aprsagent.com kanal planına bağlantı vermeyecek.
 - Bu sayfa için BTK'nın yayımlanmış bir kanal/Echolink planı bulunamadı. FTM Md.22(12) "Kurum tarafından yapılan frekans planlamasına uyulur" diyor; böyle bir plan çıkarsa sayfa ona göre güncellenmeli.
 
 **12 Aralık 2026 — Yayın adresi https://mevzuat.aprsagent.com/ oldu.** GitHub kullanıcı adı
@@ -44,8 +73,7 @@ yönlendirme yaşatacak.
 
 
 **15 Kasım 2026 — Sürüm 1.13: dernek mevzuatı atıfları (Tablo A Analiz v1.6, Envanter v1.6).**
-Kullanıcı TRAC tüzüğü, Dernekler Kanunu ve Medeni Kanun'un referanslarda olup olmadığını sordu.
-Durum şuydu: yalnız TRAC Tüzüğü vardı (ana sayfa bağlantısıyla); 4721 ve 5253 hiçbir belgede
+Önceki durum: yalnız TRAC Tüzüğü vardı (ana sayfa bağlantısıyla); 4721 ve 5253 hiçbir belgede
 geçmiyordu. Birincil metinden okunanlar: TMK Md.56-62, 5253 Md.1-5 (mevzuat.gov.tr iframe), TRAC
 Tüzüğü'nün 19 sayfalık PDF'inin tamamı. GA-CROSS'un "TR Mevzuatı" metnine (Analiz ve Envanter
 "Gri Alanlar" E13) dernek ve tüzel kişilik tanımı eklendi; sorun metni ve talep **bilerek**
@@ -58,13 +86,13 @@ Gazete'den okunmadı. Ayrıca tüzükte kamu yararı kararının numarası kapak
 "91/1741" yazıyor; bu tutarsızlık belgelere işlenmedi. **Tarafsızlık notu:** tüzükte üyelerin
 başka bir derneğe üye olmasını kısıtlayan Md.7/ı gibi hükümler var; konuyla (röle hükümleri)
 doğrudan ilgili olmadıkları için belgelere alınmadı. Bunları eklemek bir derneğin iç düzenini
-tartışmaya açmak olur; eklenecekse kullanıcıya sorulmalı.
+tartışmaya açmak olur; eklenmesi ayrı bir karar gerektirir.
 
 **Tuzak:** `curl` mevzuat.gov.tr'nin PDF bağlantılarında zaman aşımına uğruyor. Bağlantıyı
 yerleşik tarayıcıda mevzuat.gov.tr sayfası açıkken `fetch` ile denetleyin; 4721, 5253 ve 2911
 için 200 döndü.
 
-**11 Ekim 2026 — Sürüm 1.12: GA-POTA (Tablo A v1.5, Tablo B v1.7).** Kullanıcının paylaştığı İBB
+**11 Ekim 2026 — Sürüm 1.12: GA-POTA (Tablo A v1.5, Tablo B v1.7).** İBB
 kaynakları (Park ve Bahçeler Kamu Hizmet Envanteri 2026, Deniz Hizmetleri kıyı etkinlikleri sayfası)
 ve 2911 sayılı Kanun (Md.2-4, 10) birincil metinden okundu. Eklenenler: belediye parklarında muhatap
 alanı yöneten belediye (İBB örneği: dilekçe, 2 hafta / 30 gün, Zabıta takibi); mülki idare (2911 izin
@@ -75,8 +103,7 @@ yer izni değil. Kaldırılan: "belediye parklarında bireysel kullanım genelli
 benzer kaynaksız ifadeler yalnızca "iddia" diye işaretlendi; bu iddiaları doğrulamak için DKMP ve OGM
 kaynakları ayrıca okunmalı.
 
-**28 Eylül 2026 — Sürüm 1.11: Tablo B v1.6, GA-REMOTE öneri olarak eklendi.** Kullanıcının
-kararıyla `GA-REMOTE` (amatör istasyonun internet üzerinden uzaktan işletilmesi; BTK + KEGM'ye
+**28 Eylül 2026 — Sürüm 1.11: Tablo B v1.6, GA-REMOTE öneri olarak eklendi.** `GA-REMOTE` (amatör istasyonun internet üzerinden uzaktan işletilmesi; BTK + KEGM'ye
 **C, yazılı görüş**) Tablo B'ye **"4. Oylamaya Girmemiş Öneriler"** adlı yeni bölümde "Öneri Ö1"
 olarak ve talep matrisine satır olarak girdi. Konu oylamadaki 22 gri alanda **yoktu**; bölüm başındaki
 not bunu açıkça söylüyor. `maddeler.json`, Sayım Raporu, ham veri **bilerek** değişmedi — GA-REMOTE
@@ -86,19 +113,18 @@ v1.6, v1.5'ten kopyalanan paragraflarla üretildi (Taslak 11 ve Ek başlığı k
 `word/document.xml` değişti, diğer 15 parça bayt bayt aynı. Paragraf farkı: yeni bölüm (21),
 matris satırı (6 hücre), sürüm geçmişi ve kapsam satırı. **Tuzak:** `<w:t[^>]*>` düzenli ifadesi
 `<w:tc>`/`<w:tcPr>`'ı da yakalar — tablo hücresi metni okurken `<w:t(?:\s[^>]*)?>` kullanın.
-Word'de açılıp görsel olarak kontrol edilmedi (makinede Word/LibreOffice yok); XML geçerli.
 
 Taslakta birincil metinden okunanlar: **FTM 2022 Md.22 (tam metin; §12 "internet-telsiz
 arayüzü kullanan … faaliyetler" serbest, §13 TCP/IP'yi amatör yöntem sayıyor)**, KEGM Yön.
 Md.23 (2010) ve 2011 değişikliği (Md.23'e dokunmuyor), mülga 2004 Yön. Md.24/a. Açık kalan:
-KEGM Yön.'ün 2011 sonrası değişiklikleri arşivde yok — başvurudan önce mevzuat.gov.tr
-konsolide metniyle Md.23 teyit edilmeli. Bağlam: `sdr-server` projesinde IC-705'in uzaktan
+yok; Md.23 mevzuat.gov.tr'deki
+birleştirilmiş metinden 31.12.2026'da teyit edildi, 2011'den sonra değişiklik bulunmuyor. Bağlam: `sdr-server` projesinde IC-705'in uzaktan
 işletilmesi sorusundan çıktı.
 
 **24 Eylül 2026 — Sürüm 1.8.** Issue #2'nin
 **Tablo A'ya düşen kısmı bitti**: Analiz v1.2, Envanter v1.2, `maddeler.json` (GA-3, GA-BAND-3,
 GA-AREDN `sorun` metinleri; `surum` 1.1), kaynak listesi, index, README, CHANGELOG. Ayrıntılı liste
-CHANGELOG 1.8'de. Bu oturumda birincil metinden okunanlar: 5809 Md.39/40/51/59/60/63, 2813 künyesi
+CHANGELOG 1.8'de. Bu sürümde birincil metinden okunanlar: 5809 Md.39/40/51/59/60/63, 2813 künyesi
 ve Md.26-36, 2873 Md.2, 3621 Md.4-6, 2918 Md.32/72/73, KEGM Yön. tam metni, FTM Teknik Ölçütler
 2022 tam metni, T/R 61-01 (18.10.2024) ve T/R 61-02 (16.02.2024) tam metni, ECA CSV (ECA9), TDDDG
 §5, 18 USC §2511, WTA 2006 s.48, 47 CFR §90.210 ve §97.307, BTK 27.11.2019 duyurusu (arşiv).
@@ -107,35 +133,28 @@ Issue'da olmayan ama bu sürümde düzeltilen bulgular: **Envanter FTM 2022'yi h
 gösteriyordu** (CLAUDE.md'deki bilinen hata, Envanter'e hiç işlenmemişti); **T/R 61-01'de "Tier"
 yapısı yok**; **FTM Md.24 salt alıcıları muaf tutuyor**; **FTM Md.22 §8 ve KEGM Md.6/5-6 yabancı
 amatör usulünü düzenliyor**; **röle-dernek bağı FTM Md.22 §12'de**; **KTK Md.73/1 eller serbest
-istisnası içermiyor**; Şekil 1'deki etiketler (TAD 2021, MFP 2019, EU9, "2004'ten beri").
+istisnası içermiyor** (istisna Yönetmelik Md.145/2'de; bkz. 1.16); Şekil 1'deki etiketler (TAD 2021, MFP 2019, EU9, "2004'ten beri").
 
-**24 Eylül 2026 — Sürüm 1.9.** Kullanıcının kararıyla Tablo B'deki GA-BAND-1 talebi yeniden
+**24 Eylül 2026 — Sürüm 1.9.** Tablo B'deki GA-BAND-1 talebi yeniden
 ifade edildi (v1.4): "Tier 1/Tier 2" yerine "Yönetmeliğin CEPT T/R 61-01 ile uyumlu kapsamlı
 güncellenmesi". Yeniden ifade **bilerek dar**: HAREC eşlemesi gibi ayrıntılar GA-3'ün konusu ve
 GA-3 toplulukça reddedildi; GA-BAND-1'e bunlar eklenirse reddedilen içerik başka kapıdan girmiş olur.
 `maddeler.json` D açıklaması da düzeltildi; sayım raporu ve ham veri dokunulmadı. Aynı sürümde Tablo B'de
 kalan TAD 2021/EU9/Tablo 25-1/FTM Taslak ifadeleri Tablo A ile eşitlendi.
 
-Aynı sürümde, kullanıcı onayıyla **GA-AREDN ve GA-DIG** öncülleri de düzeltildi. TAD (2018)
+Aynı sürümde **GA-AREDN ve GA-DIG** öncülleri de düzeltildi. TAD (2018)
 okununca TAD08-01-06'nın tahsisi bulunan mikrodalga bantlarını zaten tanımladığı görüldü (A/B,
 75 W / 400 W p.e.p., 21 emisyon tipi; veri ve geniş bantlı sayısal emisyon yok). **Tablo A v1.2 bu konuda
 yanlış bir ifadeyi korumuştu**, v1.3'te düzeltildi. Ders: eski metinden devralınan bir öncülü, yeni
 yazılan cümlenin içinde de birincil metinden okumadan bırakmayın.
 
-**25 Eylül 2026 — Sürüm 1.10.** GA-BAND-3 düzeltildi (Tablo B v1.5, Tablo A v1.4). Kullanıcı
-"2,4 GHz'de tahsis olması lazım, defalarca geçmiştik" dedi; güncel MFP (BTK sitesi, 2023 baskısı)
+**25 Eylül 2026 — Sürüm 1.10.** GA-BAND-3 düzeltildi (Tablo B v1.5, Tablo A v1.4). Güncel MFP (BTK sitesi, 2023 baskısı)
 **sayfa konumlarıyla** yeniden okundu ve **2,4 GHz'de ulusal amatör tahsisi olmadığı kesinleşti**:
 s.93, 2300-2450 MHz satırında ITU sütunundaki "Amateur"un hizasında Milli Plan sütununda "HAVA
 MOBİL" yazıyor. Bu konu bir daha açılırsa aynı sayfaya bakın; tartışmayı yeniden başlatmayın.
 Aynı okumada MFP'nin amatöre verdiği 5,7 / 10 / 24 GHz aralıklarının TAD ve FTM'den geniş olduğu
 görüldü (açık aralıklar: 5670-5820 MHz, 10000-10450 / 10452-10500 MHz, 24050-24250 MHz). GA-BAND-3
 talebi bu aralıklara yöneltildi; 3,4/10/24 GHz MFP teyidi kapandı.
-
-**Sıradaki iş:**
-1. **Issue #2'nin kalanı: Sunum (.pptx) ve Oy Pusulası (.docx), ikisi de v1.3.** Tablo A'daki
-   düzeltmelerin aynıları büyük olasılıkla buralarda da duruyor. `araclar/ooxml_metin.py` pptx için
-   `Doc(xml, "a:p", "a:t")` ile kullanılabilir.
-2. Issue #2 GitHub'da henüz kapatılmadı; Sunum/Oy Pusulası bitince kapatılabilir.
 
 **24 Eylül 2026 — Sürüm 1.6.** Buğra Canata'nın (@bcanata) 20 Ağustos'tan beri bekleyen PR #1'i
 birleştirildi (`b122c0b`, rebase ile, commit onun adıyla), ardından `0cfbb48` CHANGELOG'u ve
@@ -183,26 +202,17 @@ yazılı görüşe indirildi, GA-BAND-1'de iki talep birlikte iletiliyor. Kuruma
 
 ## Açık kalanlar
 
-0. **Issue #2 — Sunum ve Oy Pusulası.** Tablo A ve B bitti; yukarıya bak.
-1. **Kurum başvuruları** Tablo B v1.5'teki taslaklarla yapılacak ve süreç kamuya açık izlenecek.
-   Bilinen öncül sorunları giderildi. Yine de Taslak 2 gerekçesinde iki cümleye bakılmalı:
-   "915 MHz yasa dışı" (aşağıda 4. madde) ve "salt dinleme serbestisi kodifiye edilmemiş, satıcılar
-   dayanaksız RX kısıtlaması uyguluyor". İkincisi FTM Md.24'ün salt alıcıları muaf tuttuğunu anmıyor.
-2. **Sunum ve Oy Pusulası hâlâ v1.3** ve oylamayı açık anlatıyor. Bir daha dağıtılacaksa
-   kapanış durumuna göre gözden geçirilmeli.
-3. **Tablo A'da §6 hâlâ "22 talep" diyor.** GA-3 ve GA-RX/Kanal'ın talebe dönüştürülmediği bilgisi
-   Tablo A'ya işlenmedi; sorun tespitini anlattığı için tutarsızlık sayılmadı.
-4. **Birincil metinden okunmamış, belgede iddia olarak duran noktalar:**
-   - ARRL "45 Baofeng'in %9'u" rakamı bir blog yorumundan; QST Ocak 2020 metni okunmadı.
-   - KTK'da eller serbest kullanıma ilişkin yönetmelik (Karayolları Trafik Yönetmeliği) hükmü incelenmedi.
-   - GA-LORA "915 MHz Türkiye'de yasa dışı": FTM Tablo 1 sıra 24a/24b'de 917,3-919,4 MHz veri
-     şebekesi KET kayıtları var. İddia yeniden ifade edilmeli ama yeni ifade de doğrulanmalı.
-   - GA-5/GA-DIG "FT8 emisyon tipi listesinde yok": Tablo 26-1, modları ada göre değil ITU sınıfına
-     göre (J2D, F1D gibi) sayıyor; FT8 bu sınıflardan birine girebilir. Öncül tartışmalı, dokunulmadı.
-   - `maddeler.json` GA-RX seçeneği "5809'a salt alım muafiyeti eklensin" diyor; muafiyet zaten FTM
-     Md.24'te var. Oylanmış seçenek olduğu için değiştirilmedi.
-   - T/R 61-01 Ek 2'de Türkiye satırı Monako'nunla aynı 11 ve 12 numaralı dipnotları taşıyor
-     (dipnot 12: "HF bantları için Mors yeterliliği gerekir"). Türkiye için kasıtlı mı, yazım hatası mı, bilinmiyor.
+1. **Kurum başvuruları** Tablo B v1.8'deki taslaklarla yapılacak ve süreç kamuya açık izlenecek.
+2. **Issue #2 GitHub'da açık.** Kalan kısmı Düzeltme Notu ile karşılandı; 1.16 yayımlanınca kapatılabilir.
+3. **23 cm bandı.** ECC/DEC/(25)01'in Türkiye'de uygulanıp uygulanmayacağı izlenmeli. Talebe dönüştürülecekse bir sonraki oylama
+   turuna veya Tablo B'nin 4. bölümüne girmeli.
+4. **Denetlenmeyenler:** diğer ülkelere (DE, US, GB vb.) ilişkin sütunlar 1.16'da yeniden okunmadı; KEGM ve BTK'nın 2027 ücret
+   tarifeleri ile TRAC Tüzüğü'nde olası bir değişikliğe bakılmadı.
+5. **Birincil metinden okunmamış, belgede iddia olarak duran noktalar:**
+   - ARRL "45 Baofeng'in %9'u" rakamı ikincil bir kaynaktan; QST Ocak 2020 metni okunmadı.
+   - FT8, FT4 gibi modların Tablo 26-1'deki hangi emisyon sınıfına girdiği BTK tarafından açıklanmamıştır.
+   - `maddeler.json` GA-RX seçeneği "5809'a salt alım muafiyeti eklensin" diyor; muafiyet FTM Md.24'te var. Oylanmış seçenek
+     olduğu için değiştirilmedi.
 
 ## Tuzaklar
 

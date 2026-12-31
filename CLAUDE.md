@@ -3,7 +3,7 @@
 Türkçe konuş. Kullanıcı Türkçe çalışıyor.
 
 Türkiye'de amatör telsizciliğe ilişkin dağınık mevzuatın derlendiği, gri alanların ve IARU/CEPT
-boşluklarının belgelendiği tarafsız inceleme çalışması. Depo: `TA3HRJ/amator-telsiz-mevzuat`
+boşluklarının belgelendiği tarafsız inceleme çalışması. Depo: `TA3HX/amator-telsiz-mevzuat`
 
 Belge projesi + küçük bir oylama uygulaması. Çıktılar `.docx`, `.xlsx`, `.pptx`;
 `index.html` yayın sayfası, `oylama.html` uzlaşı oylaması arayüzü.

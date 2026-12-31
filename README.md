@@ -1,6 +1,6 @@
 # Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması
 
-**Sürüm 1.15 · 18 Aralık 2026**
+**Sürüm 1.16 · 31 Aralık 2026**
 
 **Yayın sayfası:** <https://mevzuat.aprsagent.com/> — belgelerin indirme sayfası ve uzlaşı oylaması.
 
@@ -22,6 +22,10 @@ tartışmaya ve oylamaya elverişli bir zemin sunmaktır.
 > **FTM Teknik Ölçütler 2022'den beri yürürlüktedir**, ilk sürümlerde "henüz yürürlüğe girmemiş
 > taslak" sayılıyordu. Ayrıca GA-BAND-1, GA-SK, GA-EMCOMM, GA-NODE ve GA-5/GA-DIG bölümleri
 > birincil kaynaklara göre yeniden yazıldı, GA-RX/Kanal talebi eklendi.
+>
+> **Sürüm 1.16 (31 Aralık 2026):** 22 konunun tamamı güncel kaynaklarla yeniden değerlendirildi. İki konuda
+> kısa yanıt değişti: araçta kullanım (`GA-ARAC`) ve LoRa (`GA-LORA`). Görsel özet:
+> [Konu Haritası](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.0.html)
 >
 > Ayrıntılar: [CHANGELOG.md](CHANGELOG.md)
 
@@ -65,13 +69,15 @@ Kuruma giden talep sayısı 22'den 20'ye indi.
 
 | Belge | Açıklama |
 |-------|----------|
-| **Tablo A — Mevzuat Analizi (v1.6)** | Gri alanlar, IARU/CEPT eksikleri, karşılaştırmalı analiz, herkes için özet; madde atıfları birincil metinlerden doğrulandı |
-| **Tablo A — Mevzuat Envanteri (v1.6)** | 24 maddelik mevzuat envanteri + resmî kaynak linkleri + gri alanlar tablosu |
-| **Tablo B — Kurumlara Talep Yazıları (v1.7, taslak)** | Uzlaşı oylaması sonuçlarına göre revize, madde atıfları birincil metinlerden doğrulandı; kuruma giden 20 talep + örnek başvuru taslakları; ayrıca oylamaya girmemiş 1 öneri (GA-REMOTE) ayrı bölümde |
-| **Uzlaşı Oy Pusulası (v1.3)** | Her gri alan için topluluk oylama pusulası (A/B/C/D/E) |
+| **Konu Haritası (v1.0)** | Başlangıç sayfası: 22 konunun kısa soru ve yanıtı, sınıf ve bant tablosu, zaman çizelgesi, oylama ısı haritası — [sayfa](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.0.html) |
+| **Tablo A — Mevzuat Analizi (v1.7)** | Gri alanlar, IARU/CEPT eksikleri, karşılaştırmalı analiz, herkes için özet, Aralık 2026 yeniden değerlendirmesi |
+| **Tablo A — Mevzuat Envanteri (v1.7)** | 26 maddelik mevzuat envanteri + resmî kaynak linkleri + gri alanlar tablosu |
+| **Tablo B — Kurumlara Talep Yazıları (v1.8, taslak)** | Uzlaşı oylaması sonuçlarına göre düzenlendi; kuruma giden 20 talep + örnek başvuru taslakları; ayrıca oylamaya girmemiş 1 öneri (GA-REMOTE) ayrı bölümde |
+| **Uzlaşı Oy Pusulası (v1.3)** | 8 Eylül 2026'da kapanan oylamanın kaydı; metni değiştirilmez |
+| **Uzlaşı Oy Pusulası — Düzeltme Notu (v1.0)** | Pusula ve Sunum metninde sonradan saptanan yanlışlar ve doğruları — [not](Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md) |
 | **index.html** | İndirme sayfası — yayında: [mevzuat.aprsagent.com](https://mevzuat.aprsagent.com/) |
 | **oylama.html** | Uzlaşı oylaması — [oylama sayfası](https://mevzuat.aprsagent.com/oylama.html) |
-| **VHF/UHF FM ve Sayısal Ses Kanal Planı (v1.1, öneri)** | 6 m, 2 m, 70 cm kanal planı önerisi; her satır BTK TAD, FTM Tablo 25 ve IARU R1 VHF El Kitabı v10.03 ile karşılaştırmalı — [sayfa](https://mevzuat.aprsagent.com/VHF_UHF_FM_DV_Kanal_Plani_v1.1.html) |
+| **VHF/UHF FM ve Sayısal Ses Kanal Planı (v1.2, öneri)** | 6 m, 2 m, 70 cm kanal planı önerisi; her satır BTK TAD, FTM Tablo 25 ve IARU R1 VHF El Kitabı v11.01 ile karşılaştırmalı — [sayfa](https://mevzuat.aprsagent.com/VHF_UHF_FM_DV_Kanal_Plani_v1.2.html) |
 | **Uzlaşı Oylaması — Sayım Raporu (v1.0)** | 50 pusulanın madde madde sonucu, sayım usulü ve topluluk tercihleri |
 | **Uzlaşı Oylaması — Ham Veri (CSV)** | Tüm oyların zaman damgalı ham dökümü; kimlik içermez |
 
@@ -86,19 +92,21 @@ kullanım, POTA arazi izinleri, AREDN mesh, LoRa/Meshtastic, gümrük geçici ç
 işareti vesayeti (GA-SK)** ve **bölge değişiminde çağrı işareti taşınabilirliği (GA-CALL)**.
 
 ## Yöntem
-Tüm dayanaklar birincil kaynaklara (mevzuat.gov.tr, Resmî Gazete, BTK, KEGM, ITU, CEPT) bağlanmıştır.
+Türkiye, CEPT, ITU ve IARU dayanakları birincil metinlerden (mevzuat.gov.tr, Resmî Gazete, BTK, KEGM, ITU, CEPT, IARU)
+okunmuştur. Diğer ülkelere ilişkin bilgilerin bir bölümü yeniden denetlenmemiştir; doğrulanamayan ifadeler belgelerde iddia
+olarak işaretlidir.
 Taslaklar Claude (Anthropic) yapay zekâsı desteğiyle hazırlanmış; kapsamlı hata analizi, birincil kaynak doğrulaması ve son düzenlemeler insan gözetimiyle yapılmıştır.
 
 ## İlgili çalışma
 
 Aynı camiaya yönelik sınav hazırlık seti ayrı bir repoda yayımlanmaktadır:
-[github.com/TA3HRJ/amator-telsiz-egitimi](https://github.com/TA3HRJ/amator-telsiz-egitimi)
+[github.com/TA3HX/amator-telsiz-egitimi](https://github.com/TA3HX/amator-telsiz-egitimi)
 
 ## Katkı
 Düzeltme ve öneriler için Issue/Pull Request açabilirsiniz. Amaç camia yararına açık ve doğru bir kaynak.
 
 ## Sorumluluk Reddi
 Taslak niteliğindedir; hata/eksik içerebilir. **Hukuki tavsiye değildir**; resmî işlemden önce birincil
-kaynaklardan doğrulayın. 7 Ağustos 2026 itibarıyla geçerli mevzuata göredir. Ticari amaç taşımaz, kişisel
+kaynaklardan doğrulayın. 31 Aralık 2026 itibarıyla geçerli mevzuata göredir. Ticari amaç taşımaz, kişisel
 veri içermez. Not: IARU Bölge 1 Türkiye üyesi kuruluş TRAC'tır (bilgi amaçlı); bu çalışma herhangi bir
 derneğe rol atfetmez ve resmî bir TRAC yayını değildir.

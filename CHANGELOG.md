@@ -1,5 +1,47 @@
 # Değişiklik Günlüğü
 
+## Sürüm 1.16 — 31 Aralık 2026
+
+**Kaynak denetimi, 22 konunun yeniden değerlendirilmesi ve Konu Haritası (Tablo A Analiz v1.7, Envanter v1.7, Tablo B v1.8,
+Kanal Planı v1.2).**
+
+- **Yeni kaynaklar.**
+  - ECC/DEC/(25)01 (27 Haziran 2025): 1258-1300 MHz için güç ve bant genişliği sınırları. Türkiye'de uygulandığına ilişkin
+    belge bulunamadı; Analiz'e oylanmamış bir gözlem olarak eklendi.
+  - IARU R1 VHF El Kitabı v11.01 (Aralık 2026), v10.03'ün yerine esas alındı.
+- **Yürürlükte değişiklik bulunmayanlar.** FTM Teknik Ölçütler (2022), TAD (2018), Milli Frekans Planı (2023), KEGM Sınav ve
+  Belgelendirme Yönetmeliği, CEPT T/R 61-01 ve T/R 61-02.
+- **Yeniden değerlendirme (Analiz §7).** Oylanan 22 konunun 11'inde sonuç aynı kaldı, 9'unda dayanak veya gerekçe düzeltildi,
+  2'sinde kısa yanıt değişti:
+  - `GA-ARAC`: Karayolları Trafik Yönetmeliği Md.145/2, haberleşme cihazının ele alınmadan kullanılmasını yasağın dışında
+    tutar. Önceki metin böyle bir istisna olmadığını yazıyordu.
+  - `GA-LORA`: 433,775 MHz, Tablo 25'teki amatör bölütlerin dışındadır; amatör belge burada ek güç sağlamaz.
+- **Dayanak düzeltmeleri.**
+  - 2813 sayılı Kanunun telsize ilişkin hükümleri 2008'de kaldırılmış, adı da değişmiştir; bu Kanuna yapılan atıflar çıkarıldı.
+    Haberleşmenin gizliliği için güncel hüküm 5809 Md.51/2'dir.
+  - "TTTE Yönetmeliği" yerine Telsiz Ekipmanları Yönetmeliği (RG 31295).
+  - KMK Md.19/2'deki oran: "nitelikli çoğunluk" yerine beşte dört.
+  - KEGM Yönetmeliğinin mülga yönetmeliğe atfı: FTM Yönetmeliği Md.8 bu atfı kendisine yapılmış sayar; "kırık atıf zinciri"
+    ifadesi kaldırıldı.
+  - Spektrum Yönetimi Yönetmeliği'nin bağlantısı (MevzuatNo 13181) ve BTK TAD bağlantısı düzeltildi.
+  - 5237 ve 5809 sayılı kanunların kabul ve yayım tarihleri ayrıldı.
+- **Tablo B.** Oylanan talepler değişmedi. Yalnızca Taslak 4'ün üçüncü talebi yeniden yazıldı: CEPT T/R 61-01 gümrük
+  işlemlerini düzenlemediğinden "gümrük uygulamasına yansıtılması" yerine rehberde açıklama isteniyor.
+- **Envanter.** İki satır eklendi (Telsiz Ekipmanları Yönetmeliği; Karayolları Trafik Kanunu ve Yönetmeliği), satır
+  yükseklikleri metne göre ayarlandı, doğrulanamayan ifadeler iddia olarak işaretlendi.
+- **Görselleştirme.**
+  - Yeni sayfa: `Konu_Haritasi_v1.0.html`. Süzülebilir konu kartları, "yanıt nerede" tablosu, sınıf ve bant tablosu, 433 MHz ve
+    23 cm çizimleri, mevzuat zaman çizelgesi, oylama ısı haritası.
+  - Analiz'e üç şekil eklendi (soru ve düzenleme eşlemesi, belge sınıfı ve bant, oylama ısı haritası); Şekil 1 ve 2 yenilendi.
+    Şekil 2'den, oylamada benimsenmeyen CEPT uyumu (GA-3) çıkarıldı.
+- **Oy Pusulası ve Sunum.** Oylanan metnin kaydı olarak v1.3'te bırakıldı; yanlışlar
+  `Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md` dosyasında listelendi (Issue #2'nin kalanı).
+- **Kanal Planı v1.2.** 70 cm simpleks için "25 kHz aralık" ifadesi El Kitabı v11.01'de yer almadığından kaldırıldı. Uyum
+  işaretleri (23/6/1) değişmedi. v1.0 ve v1.1 adresleri v1.2'ye yönlendirir.
+- **Denetlenmeyenler.** Almanya, ABD, İngiltere ve diğer ülkelere ilişkin bilgiler bu sürümde yeniden okunmadı.
+
+---
+
 ## Sürüm 1.15 — 18 Aralık 2026
 
 **Kanal Planı v1.1: taslaktaki düzende kanal tablosu ve "IARU no" açıklaması.**
@@ -7,7 +49,7 @@
 - **Kanal tablosu eklendi.** Taslak .xlsx'in ilk sayfasındaki düzenle, her bant için simpleks,
   Echolink ve röle kanalları yan yana (#, telsiz RX/TX, yorum). Bant ve sütun başlıklarındaki köşeli
   parantezli sayılar sayfanın Kaynaklar listesine bağlanır.
-- **"IARU ızgarası dışında" ifadesi kaldırıldı.** Okuyucu geri bildirimi: açıklamasız anlaşılmıyordu.
+- **"IARU ızgarası dışında" ifadesi kaldırıldı.** Terim açıklanmadan kullanılmıştı.
   2 m Echolink kanalları (144.875–144.9625) için bu ifade yanlıştı da: IARU FM kanallarını 145.000 MHz
   altında hiç numaralandırmaz, yani bu frekanslar ızgara dışı değil, numaralandırılan aralığın
   dışındadır. Artık her kutuda nedeni yazıyor: 10 kHz adımına düşmüyor (6 m), 51/145 MHz altı
