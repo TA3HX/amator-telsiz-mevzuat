@@ -4,8 +4,22 @@ Son güncelleme: 31 Aralık 2026
 
 ## Nerede kalındı
 
+**31 Aralık 2026 — Sürüm 2.0: tek Ana Belge ve Toplantı Özeti.**
+Güncel dosyalar: `Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0` (.pdf, .docx), `Amator_Telsizcilik_Mevzuati_Toplanti_Ozeti_v2.0.pdf`,
+`Konu_Haritasi_v1.1.html`, Kanal Planı v1.2, `Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md`. Ayrıntılı liste CHANGELOG 2.0'da.
+
+- Analiz, Envanter ve Tablo B ayrı dosya olarak sürdürülmüyor. Karşılıkları: Bölüm 2-4, Ek B ve C, Ek A.
+- Oylama kayıtları değiştirilmez; içlerindeki "Tablo B" göndermesi Ek A demektir.
+- Betikler git'in izlemediği `ara_gorev/surum_2.0/` klasöründe. Sıra: `anabelge.py` (docx) → `anapdf.ps1` (Word ile PDF ve
+  `sayfa.json`) → `anabelge.py` (docx içindeki sayfa numaraları). Özet: `ozet.py` → `ozet.sh`. İçerik `veri.py` ve
+  `icerik1-3.py` dosyalarında.
+- Denetlendi: Spektrum, Telsiz İşlemleri ve KEGM yönetmeliklerinde 2026 değişikliği yok; Gümrük Yönetmeliği'nin son
+  değişikliği 15.01.2025, Ek-71 kuralı aynı.
+- **Tuzak:** 1.16'da "yeni düzenleme yok" denen GA-POTA'da 2873 sayılı Kanun değişmişti. Bir konuya "değişmedi" demeden önce
+  dayandığı her kanunun değişiklik tablosuna ayrı ayrı bakılmalı. Kanunda geçmeyen yasak, yorum olarak işaretlenmeli.
+
 **31 Aralık 2026 — Sürüm 1.16: kaynak denetimi, 22 konunun yeniden değerlendirilmesi, Konu Haritası.**
-Güncel dosyalar: Analiz v1.7, Envanter v1.7, Tablo B v1.8, Kanal Planı v1.2, `Konu_Haritasi_v1.0.html`,
+O sürümün dosyaları: Analiz v1.7, Envanter v1.7, Tablo B v1.8, Kanal Planı v1.2, `Konu_Haritasi_v1.0.html`,
 `Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md`. Ayrıntılı liste CHANGELOG 1.16'da.
 
 Kaynak denetiminin sonuçları (birincil metinden, 31.12.2026):
@@ -202,17 +216,21 @@ yazılı görüşe indirildi, GA-BAND-1'de iki talep birlikte iletiliyor. Kuruma
 
 ## Açık kalanlar
 
-1. **Kurum başvuruları** Tablo B v1.8'deki taslaklarla yapılacak ve süreç kamuya açık izlenecek.
+1. **Kurum başvuruları** Ana Belge v2.0 Ek A'daki taslaklarla yapılacak ve süreç kamuya açık izlenecek.
 2. **Issue #2 kapandı (31.12.2026).** Kalan kısmı Düzeltme Notu ile karşılandı.
 3. **23 cm bandı.** ECC/DEC/(25)01'in Türkiye'de uygulanıp uygulanmayacağı izlenmeli. Talebe dönüştürülecekse bir sonraki oylama
-   turuna veya Tablo B'nin 4. bölümüne girmeli.
-4. **Denetlenmeyenler:** diğer ülkelere (DE, US, GB vb.) ilişkin sütunlar 1.16'da yeniden okunmadı; KEGM ve BTK'nın 2027 ücret
+   turuna veya Ek A'nın oylanmamış öneriler kısmına girmeli.
+4. **Denetlenmeyenler:** diğer ülkelere (DE, US, GB vb.) ilişkin bilgilerin bir bölümü yeniden okunmadı; KEGM ve BTK'nın 2027 ücret
    tarifeleri ile TRAC Tüzüğü'nde olası bir değişikliğe bakılmadı.
 5. **Birincil metinden okunmamış, belgede iddia olarak duran noktalar:**
    - ARRL "45 Baofeng'in %9'u" rakamı ikincil bir kaynaktan; QST Ocak 2020 metni okunmadı.
    - FT8, FT4 gibi modların Tablo 26-1'deki hangi emisyon sınıfına girdiği BTK tarafından açıklanmamıştır.
    - `maddeler.json` GA-RX seçeneği "5809'a salt alım muafiyeti eklensin" diyor; muafiyet FTM Md.24'te var. Oylanmış seçenek
      olduğu için değiştirilmedi.
+6. **Araçta harici hoparlör.** Karayolları Trafik Yönetmeliği Md.144/ç (RG 33299, 03.07.2026) "ilave hoparlör, amplifikatör ve
+   benzeri ses sistemlerini" yasaklıyor; telsizin harici hoparlörünü kapsayıp kapsamadığı yazılı değil.
+7. **Orman ve milli park.** 6831 sayılı Kanunda "anten" sözcüğü geçmiyor; bu bir serbestlik değildir, uygulama ilgili idareye
+   sorulmalı.
 
 ## Tuzaklar
 

@@ -1,4 +1,4 @@
-# Tablo A — Mevzuat Envanteri · Resmî Kaynak Linkleri (26 madde)
+# Mevzuat Künyesi · Resmî Kaynak Linkleri (26 madde)
 
 Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, BTK, KEGM, ITU, CEPT).
 
@@ -33,7 +33,7 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 
 *Not: 7, 9 ve 10 numaralı maddeler mülga/konsolide olduğundan, 15 numaralı madde Resmî Gazete'de değil Kurum internet sitesinde yayımlandığından en yakın resmî kaynağa yönlendirilmiştir. 15 numaralı madde önceki sürümlerde "taslak" olarak gösteriliyordu; Kurul kararı ölçütleri onaylamış ve yayımlanmasına karar vermiştir.*
 
-## Tablo A düzeltmelerinde (v1.2 ve sonrası) kullanılan ek birincil kaynaklar
+## Kullanılan ek kaynaklar
 
 | Konu | Kaynak |
 |------|--------|
@@ -49,7 +49,7 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 | ABD 47 CFR §90.210 ve §97.307 (istenmeyen emisyon sınırları) | https://www.law.cornell.edu/cfr/text/47/90.210 · https://www.law.cornell.edu/cfr/text/47/97.307 |
 | 2918 KTK Md.32, 72, 73 | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2918.pdf |
 | 3621 Kıyı Kanunu Md.4-6 | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.3621.pdf |
-| 2873 Milli Parklar Kanunu Md.2 | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2873.pdf |
+| 2873 Milli Parklar Kanunu Md.2, 14, 21 | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2873.pdf |
 | BTK güvensiz cihaz duyurusu (27.11.2019; özgün adres yanıt vermiyor, arşiv kopyası) | https://web.archive.org/web/20200226053829/https://www.btk.gov.tr/duyurular/kamuoyuna-duyurulur-guvensiz-oldugu-tespit-edilen-cihazlar |
 | BTK Milli Frekans Planı (2023 baskısı; s.93: 2300-2450 MHz, s.103-104: 5,7 GHz, s.114-115: 10 GHz, s.127: 24 GHz) | https://www.btk.gov.tr/milli-frekans-plani |
 | 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu (Md.2-4, 10) | https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2911.pdf |
@@ -60,3 +60,12 @@ Kalıcı/devlet kaynakları önceliklendirildi (mevzuat.gov.tr, Resmî Gazete, B
 | FT8/FT4 protokolü, QEX Temmuz/Ağustos 2020 | https://wsjt.sourceforge.io/FT4_FT8_QEX.pdf |
 | Winlink Open B2F protokolü | https://winlink.org/B2F |
 | FCC DA 13-1918 (RM-11699 şifreleme dilekçesinin reddi) | https://docs.fcc.gov/public/attachments/DA-13-1918A1.txt |
+| 5271 sayılı Ceza Muhakemesi Kanunu (CMK), Md.134 | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5 |
+| ABD 47 CFR §97.205 (röle) | https://www.law.cornell.edu/cfr/text/47/97.205 |
+| ABD 47 CFR §97.101 (kasıtlı girişim) | https://www.law.cornell.edu/cfr/text/47/97.101 |
+| 6831 sayılı Orman Kanunu, Md.17 ve 76 | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6831&MevzuatTur=1&MevzuatTertip=3 |
+| 5393 sayılı Belediye Kanunu, Md.14-15 | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5393&MevzuatTur=1&MevzuatTertip=5 |
+| 6502 sayılı Tüketicinin Korunması Hakkında Kanun | https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6502&MevzuatTur=1&MevzuatTertip=5 |
+| IARU Bölge 1, acil haberleşme sayfası | https://www.iaru-r1.org/on-the-air/emergency-communications/ |
+| IARU Bölge 1, WRC-19 ve 50 MHz | https://www.iaru-r1.org/2019/wrc19-more-details-on-the-50mhz-changes/ |
+| IARU Bölge 1, WRC-23 sonuçları | https://www.iaru-r1.org/2023/wrc-23-outcome/ |

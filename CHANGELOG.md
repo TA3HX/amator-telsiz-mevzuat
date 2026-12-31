@@ -1,5 +1,31 @@
 # Değişiklik Günlüğü
 
+## Sürüm 2.0 — 31 Aralık 2026
+
+**Üç belge tek Ana Belge'de birleştirildi, Toplantı Özeti eklendi.**
+
+- **Ana Belge v2.0** (PDF ve Word, 65 sayfa, A4). Eski adların karşılığı:
+  - Tablo A — Mevzuat Analizi v1.7 → Bölüm 2-4
+  - Tablo A — Mevzuat Envanteri v1.7 → Ek B ve Ek C
+  - Tablo B — Talep Yazıları v1.8 → Ek A
+  - Bu üç dosya kaldırıldı; git geçmişinde duruyor.
+- **Toplantı Özeti v2.0** (PDF, 4 sayfa).
+- **Oylanan taleplerin içeriği değişmedi.** Oy Pusulası, Sunum, Sayım Raporu, ham veri ve Düzeltme Notu oylamanın kaydı
+  olarak ayrı ve değişmeden kaldı. Bu dosyalardaki "Tablo B" göndermeleri Ana Belge Ek A olarak okunmalıdır.
+- **Mevzuat değişiklikleri (1.16'da eksikti).**
+  - `GA-POTA`: 2873 sayılı Milli Parklar Kanunu, 7576 sayılı Kanunla değişti (11.03.2026). 1.16, bu konuda yeni bir düzenleme
+    saptanmadığını yazıyordu.
+  - `GA-ARAC`: Karayolları Trafik Yönetmeliği Md.144'e eklenen bentler (RG 33299, 03.07.2026) ile KTK Md.32 ve 72'de
+    7574 sayılı Kanunla yapılan değişiklikler (12.02.2026) işlendi.
+- **İfade düzeltmeleri.** "Orman arazisinde anten dikmek yasak" ve "milli parkta organizasyon niteliğindeki faaliyet izin
+  gerektirir" cümleleri kanun metni değil, yorumdu. Kanunda bu yönde yeni bir serbestlik yoktur; ilgili idareye sorulmalıdır.
+- **Yeniden değerlendirme sayıları:** 10 konuda sonuç aynı, 10 konuda dayanak düzeltildi, 2 konuda kısa yanıt değişti
+  (1.16'da 11/9/2; fark `GA-POTA`).
+- **Konu Haritası v1.1.** Yukarıdaki değişiklikler ve yeni belge bağlantıları işlendi; v1.0 adresi v1.1'e yönlendirir.
+- **Denetlenmeyenler.** Diğer ülkelere ilişkin bilgilerin bir bölümü ve KEGM'nin 2027 ücret tarifesi.
+
+---
+
 ## Sürüm 1.16 — 31 Aralık 2026
 
 **Kaynak denetimi, 22 konunun yeniden değerlendirilmesi ve Konu Haritası (Tablo A Analiz v1.7, Envanter v1.7, Tablo B v1.8,

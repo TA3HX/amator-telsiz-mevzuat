@@ -1,6 +1,6 @@
 # Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması
 
-**Sürüm 1.16 · 31 Aralık 2026**
+**Sürüm 2.0 · 31 Aralık 2026**
 
 **Yayın sayfası:** <https://mevzuat.aprsagent.com/> — belgelerin indirme sayfası ve uzlaşı oylaması.
 
@@ -23,9 +23,10 @@ tartışmaya ve oylamaya elverişli bir zemin sunmaktır.
 > taslak" sayılıyordu. Ayrıca GA-BAND-1, GA-SK, GA-EMCOMM, GA-NODE ve GA-5/GA-DIG bölümleri
 > birincil kaynaklara göre yeniden yazıldı, GA-RX/Kanal talebi eklendi.
 >
-> **Sürüm 1.16 (31 Aralık 2026):** 22 konunun tamamı güncel kaynaklarla yeniden değerlendirildi. İki konuda
-> kısa yanıt değişti: araçta kullanım (`GA-ARAC`) ve LoRa (`GA-LORA`). Görsel özet:
-> [Konu Haritası](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.0.html)
+> **Sürüm 2.0 (31 Aralık 2026):** Mevzuat Analizi, Mevzuat Envanteri ve Talep Yazıları tek Ana Belge'de birleştirildi;
+> yanına 4 sayfalık Toplantı Özeti eklendi. Eski adların karşılığı: Tablo A Analiz → Bölüm 2-4, Tablo A Envanter →
+> Ek B ve C, Tablo B → Ek A. Park, orman ve kıyı (`GA-POTA`) ile araçta kullanım (`GA-ARAC`) konuları 2026 değişikliklerine
+> göre güncellendi. Görsel özet: [Konu Haritası](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.1.html)
 >
 > Ayrıntılar: [CHANGELOG.md](CHANGELOG.md)
 
@@ -48,9 +49,9 @@ ayrı bir bölüm olarak incelenmiştir.
 işareti vesayeti) ile `GA-BAND-1` (sınıf yetki tablosu). GA-SK, mükerrer şüphesi taşıyan pusulalar
 çıkarıldığında berabere kalmaktadır.
 
-### Sonuçların Tablo B'ye etkisi
+### Sonuçların talep yazılarına etkisi
 
-Kurumlara gidecek talep yazıları oylama sonucuna göre yeniden düzenlendi (Tablo B v1.2):
+Kurumlara gidecek talep yazıları oylama sonucuna göre yeniden düzenlendi (eski adıyla Tablo B, bugün Ana Belge Ek A):
 
 | Gri alan | Topluluk tercihi | Talep yazısına etkisi |
 |---|---|---|
@@ -61,18 +62,17 @@ Kurumlara gidecek talep yazıları oylama sonucuna göre yeniden düzenlendi (Ta
 | `GA-AREDN` | Yazılı görüş | Düzenleme talebinden teknik parametre talebine indirildi |
 | `GA-BAND-1` | Yakın (25 / 23) | İki talep birlikte iletiliyor |
 
-Toplulukça reddedilen talepler silinmedi; Tablo B'nin sonundaki **"Topluluk Tercihi Nedeniyle
-Başvuruya Dönüştürülmeyen Talepler"** ekinde oy sonuçları ve gerekçeleriyle birlikte duruyor.
+Toplulukça reddedilen talepler silinmedi; Ana Belge Ek A'nın sonundaki **"Kuruma gönderilmeyen iki konu"**
+bölümünde oy sonuçları ve gerekçeleriyle birlikte duruyor.
 Kuruma giden talep sayısı 22'den 20'ye indi.
 
 ## İçindekiler
 
 | Belge | Açıklama |
 |-------|----------|
-| **Konu Haritası (v1.0)** | Başlangıç sayfası: 22 konunun kısa soru ve yanıtı, sınıf ve bant tablosu, zaman çizelgesi, oylama ısı haritası — [sayfa](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.0.html) |
-| **Tablo A — Mevzuat Analizi (v1.7)** | Gri alanlar, IARU/CEPT eksikleri, karşılaştırmalı analiz, herkes için özet, Aralık 2026 yeniden değerlendirmesi |
-| **Tablo A — Mevzuat Envanteri (v1.7)** | 26 maddelik mevzuat envanteri + resmî kaynak linkleri + gri alanlar tablosu |
-| **Tablo B — Kurumlara Talep Yazıları (v1.8, taslak)** | Uzlaşı oylaması sonuçlarına göre düzenlendi; kuruma giden 20 talep + örnek başvuru taslakları; ayrıca oylamaya girmemiş 1 öneri (GA-REMOTE) ayrı bölümde |
+| **Konu Haritası (v1.1)** | Başlangıç sayfası: 22 konunun kısa soru ve yanıtı, sınıf ve bant tablosu, zaman çizelgesi, oylama ısı haritası — [sayfa](https://mevzuat.aprsagent.com/Konu_Haritasi_v1.1.html) |
+| **Ana Belge (v2.0)** | 65 sayfa, A4 baskıya uygun: 22 konunun incelemesi, IARU/CEPT karşılaştırması, 20 talebi içeren yazılar ve oylanmamış 1 öneri (Ek A), mevzuat künyesi (Ek B), kaynaklar (Ek C) — [PDF](Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0.pdf) · [Word](Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0.docx) |
+| **Toplantı Özeti (v2.0)** | 4 sayfa: ana bulgular, 22 konu bir bakışta, sınıf ve bant tablosu — [PDF](Amator_Telsizcilik_Mevzuati_Toplanti_Ozeti_v2.0.pdf) |
 | **Uzlaşı Oy Pusulası (v1.3)** | 8 Eylül 2026'da kapanan oylamanın kaydı; metni değiştirilmez |
 | **Uzlaşı Oy Pusulası — Düzeltme Notu (v1.0)** | Pusula ve Sunum metninde sonradan saptanan yanlışlar ve doğruları — [not](Uzlasi_Oy_Pusulasi_Duzeltme_Notu_v1.0.md) |
 | **index.html** | İndirme sayfası — yayında: [mevzuat.aprsagent.com](https://mevzuat.aprsagent.com/) |

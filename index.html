@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması (Sürüm 1.16)</title>
+<title>Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması (Sürüm 2.0)</title>
 <style>
   :root{ --navy:#1f3864; --blue:#2e75b6; --bg:#f6f8fb; --card:#fff; --line:#e2e8f0; --ink:#1f2933; --muted:#66727f; }
   *{ box-sizing:border-box; }
@@ -20,7 +20,7 @@
   a.file{ display:flex; align-items:center; gap:14px; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; transition:.15s; }
   a.file:hover{ border-color:var(--blue); box-shadow:0 3px 12px rgba(46,117,182,.12); transform:translateY(-1px); }
   .tag{ flex:0 0 auto; width:44px; height:44px; border-radius:9px; display:grid; place-items:center; font-weight:700; font-size:.72rem; color:#fff; }
-  .doc{ background:var(--blue); } .xls{ background:#217346; } .ppt{ background:#c43e1c; } .web{ background:var(--navy); }
+  .doc{ background:var(--blue); } .pdf{ background:#a33226; } .xls{ background:#217346; } .ppt{ background:#c43e1c; } .web{ background:var(--navy); }
   .file .t{ font-weight:600; } .file .d{ color:var(--muted); font-size:.83rem; }
   .file .arrow{ margin-left:auto; color:var(--blue); font-size:1.2rem; }
   .oyla{ background:linear-gradient(135deg,#1f3864,#2e75b6); color:#fff; border-radius:12px;
@@ -60,7 +60,7 @@
     <p class="kicker">Türkiye</p>
     <h1>Amatör Telsizcilik Mevzuatı — İnceleme ve Öneri Çalışması</h1>
     <p class="sub">Gri Alanlar · IARU/CEPT Boşlukları · Kurumlara Talep Yazıları</p>
-    <p><span class="badge">Sürüm 1.16 · 31 Aralık 2026</span></p>
+    <p><span class="badge">Sürüm 2.0 · 31 Aralık 2026</span></p>
   </header>
 
   <div class="oyla">
@@ -114,8 +114,8 @@
       çıkarıldığında berabere kalmaktadır; bu maddede tek bir topluluk tercihinden söz edilemez.
     </div>
 
-    <p><strong>Sonuçlar Tablo B'ye nasıl işlendi.</strong> Kurumlara gidecek talep yazıları
-    oylamanın sonucuna göre yeniden düzenlendi (v1.2):</p>
+    <p><strong>Sonuçlar talep yazılarına nasıl işlendi.</strong> Kurumlara gidecek yazılar
+    (eski adıyla Tablo B, bugün Ana Belge’nin Ek A’sı) oylamanın sonucuna göre yeniden düzenlendi:</p>
     <ul>
       <li><strong>İki talep başvuru metninden çıkarıldı.</strong> Topluluk <strong>GA-3</strong>
       (CEPT ve B/C sınıfı HAREC boşluğu, 35 oya karşı 4) ile <strong>GA-RX/Kanal</strong>
@@ -217,35 +217,48 @@
     <strong>FTM Teknik Ölçütler 2022'den beri yürürlüktedir</strong>, ilk sürümlerde &ldquo;henüz
     yürürlüğe girmemiş taslak&rdquo; sayılıyordu. Ayrıca GA-BAND-1, GA-SK, GA-EMCOMM, GA-NODE ve
     GA-5/GA-DIG bölümleri birincil kaynaklara göre yeniden yazıldı, GA-RX/Kanal talebi eklendi.</p>
-    <p><strong>Sürüm 1.16 (31 Aralık 2026):</strong> 22 konunun tamamı güncel kaynaklarla yeniden değerlendirildi.
-    İki konuda kısa yanıt değişti: araçta kullanım (GA-ARAC) ve LoRa (GA-LORA). Konuların tek sayfalık görsel özeti
-    için <a href="Konu_Haritasi_v1.0.html">Konu Haritası</a>’na bakabilirsiniz.</p>
+    <p><strong>Sürüm 2.0 (31 Aralık 2026):</strong> Mevzuat Analizi, Mevzuat Envanteri ve Talep Yazıları tek
+    <a href="Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0.pdf">Ana Belge</a>’de birleştirildi; yanına 4 sayfalık bir
+    <a href="Amator_Telsizcilik_Mevzuati_Toplanti_Ozeti_v2.0.pdf">Toplantı Özeti</a> eklendi. Eski adlarla arayanlar için: Tablo A Analiz
+    → Bölüm 2-4, Tablo A Envanter → Ek B ve C, Tablo B → Ek A.</p>
+    <p>Park, orman ve kıyı (GA-POTA) ile araçta kullanım (GA-ARAC) konuları 2026’daki kanun ve yönetmelik değişikliklerine
+    göre güncellendi. Önceki sürümde kanun hükmü gibi yazılmış iki ifade yorumdu ve düzeltildi. Oylanan taleplerin içeriği değişmedi.</p>
     <p>Ayrıntılar:
     <a href="https://github.com/TA3HX/amator-telsiz-mevzuat/blob/main/CHANGELOG.md">CHANGELOG.md</a></p>
   </div>
 
   <h2>Belgeler</h2>
   <div class="files">
-    <a class="file" href="Konu_Haritasi_v1.0.html">
+    <a class="file" href="Konu_Haritasi_v1.1.html">
       <span class="tag web">HTML</span>
-      <span><span class="t">Konu Haritası (v1.0)</span><br><span class="d">Buradan başlayın: 22 konunun kısa soru ve yanıtı, sınıf ve bant tablosu, zaman çizelgesi, oylama ısı haritası</span></span>
+      <span><span class="t">Konu Haritası (v1.1)</span><br><span class="d">Buradan başlayın: 22 konunun kısa soru ve yanıtı, sınıf ve bant tablosu, zaman çizelgesi, oylama ısı haritası</span></span>
       <span class="arrow">→</span>
     </a>
-    <a class="file" href="Amator_Telsizcilik_Tablo_A_Mevzuat_Analizi_v1.7.docx">
+    <a class="file" href="Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0.pdf">
+      <span class="tag pdf">PDF</span>
+      <span><span class="t">Ana Belge (v2.0)</span><br><span class="d">65 sayfa, A4 baskıya uygun: 22 konunun incelemesi, IARU/CEPT karşılaştırması, kurumlara talep yazıları (Ek A), mevzuat künyesi (Ek B), kaynaklar (Ek C)</span></span>
+      <span class="arrow">↓</span>
+    </a>
+    <a class="file" href="Amator_Telsizcilik_Mevzuati_Ana_Belge_v2.0.docx">
       <span class="tag doc">DOCX</span>
-      <span><span class="t">Tablo A — Mevzuat Analizi (v1.7)</span><br><span class="d">Gri alanlar, IARU/CEPT eksikleri, karşılaştırmalı analiz, herkes için özet, Aralık 2026 yeniden değerlendirmesi</span></span>
+      <span><span class="t">Ana Belge — düzenlenebilir Word sürümü (v2.0)</span><br><span class="d">Aynı içerik; talep yazılarındaki boş alanları doldurmak için</span></span>
       <span class="arrow">↓</span>
     </a>
-    <a class="file" href="Amator_Telsizcilik_Tablo_A_Mevzuat_Envanteri_v1.7.xlsx">
-      <span class="tag xls">XLSX</span>
-      <span><span class="t">Tablo A — Mevzuat Envanteri (v1.7)</span><br><span class="d">26 maddelik mevzuat envanteri + resmî kaynak linkleri, gri alanlar tablosu</span></span>
+    <a class="file" href="Amator_Telsizcilik_Mevzuati_Toplanti_Ozeti_v2.0.pdf">
+      <span class="tag pdf">PDF</span>
+      <span><span class="t">Toplantı Özeti (v2.0)</span><br><span class="d">4 sayfa: ana bulgular, 22 konu bir bakışta, sınıf ve bant tablosu, sıradaki adımlar</span></span>
       <span class="arrow">↓</span>
     </a>
-    <a class="file" href="Amator_Telsizcilik_Tablo_B_Kurum_Talep_Yazilari_Taslak_v1.8.docx">
-      <span class="tag doc">DOCX</span>
-      <span><span class="t">Tablo B — Kurumlara Talep Yazıları (v1.8, taslak)</span><br><span class="d">Uzlaşı oylaması sonuçlarına göre düzenlendi · kuruma giden 20 talep + örnek başvuru taslakları · oylamaya girmemiş 1 öneri (GA-REMOTE) ayrı bölümde</span></span>
-      <span class="arrow">↓</span>
+    <a class="file" href="VHF_UHF_FM_DV_Kanal_Plani_v1.2.html">
+      <span class="tag web">HTML</span>
+      <span><span class="t">Türkiye Amatör VHF/UHF FM ve Sayısal Ses Kanal Planı (öneri, v1.2)</span><br><span class="d">BTK TAD ve FTM Teknik Ölçütleri esas alınarak, IARU 1. Bölge tavsiyeleriyle karşılaştırmalı öneri · resmî bir kanal planı değildir</span></span>
+      <span class="arrow">→</span>
     </a>
+  </div>
+
+  <h2>Oylama arşivi</h2>
+  <p>8 Eylül 2026’da kapanan oylamanın kaydıdır; bu dosyalar değiştirilmez.</p>
+  <div class="files">
     <a class="file" href="Amator_Telsizcilik_Uzlasi_Oy_Pusulasi_v1.3.docx">
       <span class="tag doc">DOCX</span>
       <span><span class="t">Uzlaşı Oy Pusulası (v1.3, kapanan oylamanın kaydı)</span><br><span class="d">8 Eylül 2026’da kapanan oylamada sorulan metin; değiştirilmez. Sonradan saptanan yanlışlar Düzeltme Notu’ndadır</span></span>
@@ -261,10 +274,15 @@
       <span><span class="t">Uzlaşı Oy Pusulası — Düzeltme Notu (v1.0)</span><br><span class="d">Pusula ve Sunum metninde oylamadan sonra saptanan yanlışlar ve doğruları; oy sonuçlarını değiştirmez</span></span>
       <span class="arrow">→</span>
     </a>
-    <a class="file" href="VHF_UHF_FM_DV_Kanal_Plani_v1.2.html">
-      <span class="tag web">HTML</span>
-      <span><span class="t">Türkiye Amatör VHF/UHF FM ve Sayısal Ses Kanal Planı (öneri, v1.2)</span><br><span class="d">BTK TAD ve FTM Teknik Ölçütleri esas alınarak, IARU 1. Bölge tavsiyeleriyle karşılaştırmalı öneri · resmî bir kanal planı değildir</span></span>
+    <a class="file" href="https://github.com/TA3HX/amator-telsiz-mevzuat/blob/main/Uzlasi_Oylamasi_Sayim_Raporu_v1.0.md">
+      <span class="tag web">NOT</span>
+      <span><span class="t">Sayım Raporu (v1.0)</span><br><span class="d">50 pusulanın madde madde sonucu, sayım usulü ve serbest görüşler</span></span>
       <span class="arrow">→</span>
+    </a>
+    <a class="file" href="Uzlasi_Oylamasi_Ham_Veri.csv">
+      <span class="tag xls">CSV</span>
+      <span><span class="t">Ham Veri</span><br><span class="d">Tüm oyların zaman damgalı dökümü; kimlik içermez</span></span>
+      <span class="arrow">↓</span>
     </a>
   </div>
 
@@ -285,7 +303,7 @@
   </div>
 
   <footer>
-    Amatör telsiz camiasına açık katkı · Bireysel gönüllü çalışma · Sürüm 1.16
+    Amatör telsiz camiasına açık katkı · Bireysel gönüllü çalışma · Sürüm 2.0
   </footer>
 </div>
 

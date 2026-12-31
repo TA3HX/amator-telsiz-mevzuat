@@ -5,7 +5,7 @@ Türkçe konuş. Kullanıcı Türkçe çalışıyor.
 Türkiye'de amatör telsizciliğe ilişkin dağınık mevzuatın derlendiği, gri alanların ve IARU/CEPT
 boşluklarının belgelendiği tarafsız inceleme çalışması. Depo: `TA3HX/amator-telsiz-mevzuat`
 
-Belge projesi + küçük bir oylama uygulaması. Çıktılar `.docx`, `.xlsx`, `.pptx`;
+Belge projesi + küçük bir oylama uygulaması. Çıktılar `.pdf`, `.docx`, `.pptx`;
 `index.html` yayın sayfası, `oylama.html` uzlaşı oylaması arayüzü.
 
 ## Tarafsızlık kısıtı — en önemli kural
